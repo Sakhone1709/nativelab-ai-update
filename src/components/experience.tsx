@@ -6,6 +6,9 @@ import { usePathname } from "@/i18n/navigation";
 import { useLocale } from "next-intl";
 import { FloatingChat } from "@/components/floating-chat";
 
+// Temporarily hidden; retain the assistant so it can be enabled again.
+const floatingChatEnabled = false;
+
 export function Experience({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const locale = useLocale();
@@ -53,5 +56,5 @@ export function Experience({ children }: { children: React.ReactNode }) {
       previous.current = pathname;
     }
   }, [pathname]);
-  return <MotionConfig reducedMotion="user"><div ref={progress} className="reading-progress" aria-hidden="true" /><div key={`${locale}:${pathname}`} className="page-enter">{children}</div><FloatingChat key={locale}/></MotionConfig>;
+  return <MotionConfig reducedMotion="user"><div ref={progress} className="reading-progress" aria-hidden="true" /><div key={`${locale}:${pathname}`} className="page-enter">{children}</div>{floatingChatEnabled && <FloatingChat key={locale}/>}</MotionConfig>;
 }
