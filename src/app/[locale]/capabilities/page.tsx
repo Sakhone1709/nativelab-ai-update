@@ -1,7 +1,7 @@
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
-import { ProfilePage } from "@/components/profile-page";
+import { CapabilitiesEnterprise } from "@/components/capabilities-enterprise";
 import { isLocale, Locale } from "@/i18n/routing";
 import { getProfilePageContent } from "@/lib/profile-pages";
 import { getSharedCopy } from "@/lib/site-copy";
@@ -23,7 +23,7 @@ export default async function CapabilitiesPage({ params }: PageProps) {
   const shared = await getSharedCopy(locale);
 
   return (
-    <ProfilePage
+    <CapabilitiesEnterprise
       content={getProfilePageContent(locale, "capabilities")}
       shared={shared}
     />

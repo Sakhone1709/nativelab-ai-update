@@ -139,34 +139,26 @@
       "company": "企業向けAIシステム開発会社。",
       "contactTitle": "お問い合わせ",
       "emailLabel": "メール",
-      "email": "studio@nativelab.ai",
+      "email": "Info@nativelab.ai",
       "phoneLabel": "電話",
-      "phone": "+66 2 026 0198",
-      "phoneHref": "tel:+6620260198",
+      "phone": "+856 20 9966 1969",
+      "phoneHref": "tel:+8562099661969",
       "addressLabel": "所在地",
       "address": "Bangkok AI Systems Studio、パトゥムワン、バンコク 10330",
       "addressHref": "https://maps.google.com/?q=Pathum%20Wan%20Bangkok%2010330",
       "socialTitle": "ソーシャル",
       "socials": [
         {
-          "label": "LinkedIn",
-          "href": "https://www.linkedin.com/company/nativelab-ai",
-          "icon": "linkedin"
+          "label": "Facebook",
+          "icon": "facebook"
         },
         {
-          "label": "X",
-          "href": "https://x.com/nativelabai",
-          "icon": "x"
+          "label": "TikTok",
+          "icon": "tiktok"
         },
         {
-          "label": "GitHub",
-          "href": "https://github.com/nativelab-ai",
-          "icon": "github"
-        },
-        {
-          "label": "ウェブサイト",
-          "href": "https://nativelab.ai",
-          "icon": "website"
+          "label": "YouTube",
+          "icon": "youtube"
         }
       ]
     }
@@ -174,7 +166,6 @@
   "Profiles": {
     "company": {
       "rowsKicker": "開発プロセス",
-      "proofKicker": "取り組み",
       "ctaKicker": "次のステップ",
       "slug": "company",
       "kicker": "会社情報",
@@ -230,21 +221,6 @@
           "description": "導入後のプロンプト、データセット、承認、監視、改善サイクルの担当を定義します。"
         }
       ],
-      "proofTitle": "取り組みの方向性",
-      "proof": [
-        {
-          "sector": "知識業務",
-          "title": "企業の知識をAIシステムへ",
-          "description": "規程、手順書、問い合わせ、文書、業務データをプライベートな知識基盤につなぎます。",
-          "outcome": "出典を確認できる回答で社内検索を支援。"
-        },
-        {
-          "sector": "業務運営",
-          "title": "AIによる作業準備",
-          "description": "エージェントが作業の準備、要約、例外の振り分けを行い、最終判断は人が担います。",
-          "outcome": "監督を維持しながら手作業の負担を軽減。"
-        }
-      ],
       "ctaTitle": "サービスの詳細をご覧ください",
       "ctaBody": "ナレッジ検索からエージェント業務、評価基盤まで、設計するAIシステムをご紹介します。",
       "ctaHref": "/capabilities",
@@ -252,7 +228,6 @@
     },
     "capabilities": {
       "rowsKicker": "開発プロセス",
-      "proofKicker": "取り組み",
       "ctaKicker": "次のステップ",
       "slug": "capabilities",
       "kicker": "サービス",
@@ -313,21 +288,6 @@
           "description": "監視、監査記録、利用者の意見、代替経路、継続的な改善の体制を追加します。"
         }
       ],
-      "proofTitle": "代表的な取り組み",
-      "proof": [
-        {
-          "sector": "コンプライアンス",
-          "title": "規程ナレッジ検索",
-          "description": "規程、管理基準、審査の質問に、出典を示して答える安全な支援システム。",
-          "outcome": "検索時間を減らし、審査の根拠を明確に。"
-        },
-        {
-          "sector": "顧客対応",
-          "title": "対応業務エージェント",
-          "description": "案件の要約、対応の提案、慎重な扱いが必要な案件の担当者への引き継ぎを行います。",
-          "outcome": "繰り返し業務の対応品質を安定させる。"
-        }
-      ],
       "ctaTitle": "システムの構成を知る",
       "ctaBody": "プライベート導入、検索、エージェント実行基盤、可観測性、評価をご紹介します。",
       "ctaHref": "/technology",
@@ -335,7 +295,6 @@
     },
     "technology": {
       "rowsKicker": "開発プロセス",
-      "proofKicker": "取り組み",
       "ctaKicker": "次のステップ",
       "slug": "technology",
       "kicker": "技術",
@@ -396,21 +355,6 @@
           "description": "テストセット、失敗の分類、回帰検証を整え、本番での動作を把握できるようにします。"
         }
       ],
-      "proofTitle": "アーキテクチャの構成例",
-      "proof": [
-        {
-          "sector": "安全な検索",
-          "title": "権限に基づく情報検索",
-          "description": "利用者がアクセスできる内容だけを検索し、回答には出典の文脈を示します。",
-          "outcome": "管理体制を維持しながら知識へのアクセスを改善。"
-        },
-        {
-          "sector": "エージェント制御",
-          "title": "承認を伴う自動化",
-          "description": "エージェントが作業を準備・提案し、機密性の高い業務の最終操作は人が承認します。",
-          "outcome": "自動化の速さと業務の管理を両立。"
-        }
-      ],
       "ctaTitle": "活用の構成例をご覧ください",
       "ctaBody": "コンプライアンス、業務運営、研究、商取引の代表的な活用事例をご紹介します。",
       "ctaHref": "/case-studies",
@@ -418,7 +362,6 @@
     },
     "case-studies": {
       "rowsKicker": "開発プロセス",
-      "proofKicker": "取り組み",
       "ctaKicker": "次のステップ",
       "slug": "case-studies",
       "kicker": "活用事例",
@@ -479,27 +422,6 @@
           "description": "利用を拡大する前に、監視、責任分担、フィードバック、運用手順を定義します。"
         }
       ],
-      "proofTitle": "期待する改善の方向性",
-      "proof": [
-        {
-          "sector": "コンプライアンス",
-          "title": "根拠の発見を素早く",
-          "description": "規程への回答を出典と結び付け、審査担当者が最初から探す代わりに検証できるようにします。",
-          "outcome": "審査時の手作業による検索を軽減。"
-        },
-        {
-          "sector": "業務運営",
-          "title": "案件準備の一貫性を向上",
-          "description": "共通の業務規則に基づき、エージェントが要約と次の対応を準備します。",
-          "outcome": "繰り返し業務のばらつきを軽減。"
-        },
-        {
-          "sector": "研究",
-          "title": "文書確認を構造化",
-          "description": "長い文書を共通項目に抽出し、比較して専門家の確認へ回します。",
-          "outcome": "仕分けの時間を減らし、専門的な判断に集中。"
-        }
-      ],
       "ctaTitle": "似た業務課題をお持ちですか",
       "ctaBody": "業務、データ源、利用者、リスクの制約をお知らせください。最初のAIシステムの進め方を整理します。",
       "ctaHref": "/contact",
@@ -507,7 +429,6 @@
     },
     "contact": {
       "rowsKicker": "開発プロセス",
-      "proofKicker": "取り組み",
       "ctaKicker": "次のステップ",
       "slug": "contact",
       "kicker": "お問い合わせ",
@@ -563,7 +484,6 @@
           "description": "本番運用の計画に進む前に、試作で何を示すべきか定義してください。"
         }
       ],
-      "proofTitle": "支援との適合性",
       "proof": [
         {
           "sector": "適した案件",
@@ -580,7 +500,7 @@
       ],
       "ctaTitle": "業務の概要をお送りください",
       "ctaBody": "業務、データ源、チーム、目指す成果をメールでお知らせください。適切な次のステップをご案内します。",
-      "ctaHref": "mailto:studio@nativelab.ai",
+      "ctaHref": "mailto:Info@nativelab.ai",
       "ctaLabel": "NativeLab AIへメール"
     }
   },

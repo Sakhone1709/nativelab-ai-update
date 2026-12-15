@@ -1,0 +1,206 @@
+[
+  {
+    "slug": "enterprise-ai-agents",
+    "category": "technology",
+    "cover": "/articles/agents.svg",
+    "status": "draft",
+    "publishedAt": null,
+    "author": null,
+    "title": "How AI Agents are Transforming Enterprise Workflows",
+    "summary": "A practical way to think about agent coordination, bounded tool use, and the decisions that should stay with people.",
+    "takeaway": "Useful autonomy begins with a clear task, limited permissions, and an understandable review path.",
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Start with the work, not the agent",
+        "paragraphs": [
+          "An enterprise workflow has inputs, permissions, decisions, and an owner. Before adding an AI agent, map how a request moves through those steps. Identify where a person searches for information, prepares a summary, checks an exception, or approves an action. The useful starting point is a narrow task with a clear handoff, rather than a system expected to handle every situation."
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Separate preparation from execution",
+        "paragraphs": [
+          "An agent may retrieve permitted information, propose a plan, and prepare a tool request. That does not mean it should be allowed to execute every request. Define which tools are approved, what inputs they accept, and which actions need an explicit human decision. Treat tool access as an application permission boundary. Check requests on the server rather than relying on the model to enforce the policy itself."
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Make review part of the design",
+        "paragraphs": [
+          "Keep the source context, proposed action, and reasons for escalation visible to the reviewer. Include a safe path for incomplete information, failed tools, and ambiguous requests. Evaluate the workflow with representative tasks before expanding its scope. This is a design approach, not a claim that any particular autonomous system is already deployed or achieves a measured business result."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "data-to-decisions",
+    "category": "use-case",
+    "cover": "/articles/decisions.svg",
+    "status": "draft",
+    "publishedAt": null,
+    "author": null,
+    "title": "From Data to Decisions: Designing an AI Use Case",
+    "summary": "An illustrative operations scenario for turning scattered information into a reviewable decision brief.",
+    "takeaway": "A useful decision assistant makes evidence and uncertainty easier to review; it does not remove accountability.",
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Define one decision",
+        "paragraphs": [
+          "Consider an illustrative planning team that reviews inventory exceptions. The team needs to understand the available stock, recent requests, and the reason an item was flagged. The first design question is not which model to use. It is what decision the reviewer must make, which evidence is necessary, and who is accountable for the final action. This scenario does not describe an identified client or completed engagement."
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Build an evidence trail",
+        "paragraphs": [
+          "Connect only the data the workflow is authorized to use. Preserve identifiers and source references so a reviewer can inspect the underlying record. Distinguish a reported fact from an AI-generated interpretation. If records disagree or required information is missing, show that uncertainty rather than turning it into a confident recommendation. Data freshness and permission checks belong in the application design."
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Evaluate the whole handoff",
+        "paragraphs": [
+          "A reviewable output might contain a short summary, supporting records, unresolved questions, and a proposed next step. Test whether a person can verify each statement and reject an unsuitable recommendation. Define success before the pilot, using agreed measures and a baseline. Do not describe expected improvements as achieved results until the workflow has been evaluated with the relevant team."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "practical-rag-guide",
+    "category": "guide",
+    "cover": "/articles/retrieval.svg",
+    "status": "draft",
+    "publishedAt": null,
+    "author": null,
+    "title": "A Practical Guide to RAG Implementation",
+    "summary": "A workflow-led checklist for retrieval, permissions, source references, and answer evaluation.",
+    "takeaway": "RAG quality depends on the source lifecycle, retrieval controls, and evaluation—not just the generated answer.",
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Understand the knowledge boundary",
+        "paragraphs": [
+          "Retrieval-augmented generation combines a retrieval step with response generation. Begin by identifying the questions the system should answer and the sources it may consult. Assign owners to the source collections and decide how updates and deletions reach the index. A document being available somewhere in the company does not mean every user should be able to retrieve it."
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Design retrieval for verification",
+        "paragraphs": [
+          "Preserve the relationship between indexed passages and the original documents. Choose document boundaries and metadata that support the actual questions. Enforce permissions during retrieval and return source references with the answer. Plan for conflicting versions, scanned content, and missing context. If the system cannot find adequate support, it should communicate the limitation instead of presenting an unsupported answer as established fact."
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Test retrieval and answers separately",
+        "paragraphs": [
+          "Create a representative question set with expected supporting sources. Check whether the retrieval stage finds the right evidence before judging the generated prose. Then review answer accuracy, source support, and appropriate uncertainty. Include permission tests and questions outside the available knowledge. Record failures and repeat the same evaluation after changes to documents, retrieval settings, prompts, or models."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "evaluation-before-scale",
+    "category": "research",
+    "cover": "/articles/evaluation.svg",
+    "status": "draft",
+    "publishedAt": null,
+    "author": null,
+    "title": "Evaluation Before Scale: Asking Better Questions of AI",
+    "summary": "A research-oriented approach to test sets, failure analysis, and human review without relying on a single score.",
+    "takeaway": "Test the behavior that matters to the workflow, and keep the evidence behind release decisions.",
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Define what good means",
+        "paragraphs": [
+          "An answer can read well and still be wrong for the task. Write down what a reviewer expects to see: relevant evidence, a correct interpretation, a useful format, and an appropriate handoff. Separate these requirements rather than hiding them in one overall score. This article proposes an evaluation method; it does not report a new experiment or benchmark result."
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Include the difficult cases",
+        "paragraphs": [
+          "Use representative tasks as well as incomplete requests, conflicting documents, restricted sources, and cases where escalation is necessary. Keep the expected behavior explicit so two reviewers can discuss a disagreement. Record examples of failure with enough context to reproduce them. A test set should reflect the workflow and its risks, not just questions that are easy for the model to answer."
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Make evaluation repeatable",
+        "paragraphs": [
+          "Keep the test inputs, review criteria, and relevant system configuration together. Repeat the evaluation after changes, and inspect which categories improved or regressed. Human review remains useful for judging unsupported claims and operational suitability. Agree on release conditions with the team responsible for the workflow instead of treating a generic benchmark as permission to deploy."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "private-ai-architecture",
+    "category": "industry",
+    "cover": "/articles/architecture.svg",
+    "status": "draft",
+    "publishedAt": null,
+    "author": null,
+    "title": "Private AI Architecture Starts with Data Boundaries",
+    "summary": "Questions enterprise teams can ask about access, deployment responsibilities, and operational ownership.",
+    "takeaway": "Privacy needs explicit data flows and operational ownership, alongside the chosen deployment environment.",
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Map where information moves",
+        "paragraphs": [
+          "Private AI is an architectural goal, not a security certification. Map which systems receive documents, prompts, retrieved passages, logs, and generated responses. Identify who operates each component and who can access its data. Deployment labels alone do not answer these questions. The design needs a clear account of the information flow and the responsibilities around it."
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Separate deployment from permission",
+        "paragraphs": [
+          "A controlled environment still needs application authorization, data boundaries, and a review process for sensitive actions. Consider how permissions are synchronized with source systems and how access changes take effect. Decide what information belongs in logs and who may inspect it. Review these choices against the organization’s actual requirements rather than assuming one deployment pattern fits every team."
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Plan for the operating life",
+        "paragraphs": [
+          "Assign owners for updates, backups, incident handling, evaluation, and removal of data. Make the handoff between development and operations explicit before launch. These are planning questions, not a promise of compliance or a guarantee that a particular infrastructure is secure. A production design must be reviewed in its own context by the responsible teams."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "workflow-first-engineering",
+    "category": "company",
+    "cover": "/articles/studio.svg",
+    "status": "draft",
+    "publishedAt": null,
+    "author": null,
+    "title": "Why Workflow-First Engineering Matters",
+    "summary": "An editorial perspective on discovery, collaboration, and building a useful path from concept to production.",
+    "takeaway": "A useful prototype helps a team make the next responsible decision about the workflow.",
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Listen before choosing components",
+        "paragraphs": [
+          "A workflow-first discussion starts with the people doing the work. Ask what they need to decide, where information is difficult to find, and which exceptions require experience. Capture the current process before proposing a new one. This editorial draft describes a development philosophy and is not a statement of an approved company policy or a report about a particular customer."
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Build a narrow, reviewable prototype",
+        "paragraphs": [
+          "Choose one operational path and define what the prototype should demonstrate. Include representative information, a review step, and a way to record errors. Let product, engineering, and the workflow owner examine the same examples. A demonstration becomes more useful when it exposes limitations and next decisions, rather than presenting only a polished success path."
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Design the handoff to production",
+        "paragraphs": [
+          "Before expanding the prototype, agree on ownership, access rules, evaluation, monitoring, and support responsibilities. Explain which work remains manual and why. Plan how feedback will lead to changes and how those changes will be checked. The goal is a system that a team can understand and operate, with a deliberate decision about whether to proceed."
+        ]
+      }
+    ]
+  }
+]

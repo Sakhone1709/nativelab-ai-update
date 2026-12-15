@@ -25,8 +25,8 @@ async function main() {
       if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
       if (!html.includes(`lang="${locale}"`)) throw new Error(`${path}: incorrect document language`);
       if ((html.match(/<h1\b/g) || []).length !== 1) throw new Error(`${path}: expected one main heading`);
-      if (!html.includes('intelligence-scene')) throw new Error(`${path}: missing hero scene`);
-      if (!html.includes('mailto:studio@nativelab.ai')) throw new Error(`${path}: missing contact action`);
+      if (!html.includes(route === '/case-studies' ? 'ai-workflow-network' : 'intelligence-scene')) throw new Error(`${path}: missing hero scene`);
+      if (!html.includes(`mailto:${messages(locale).Home.footer.email}`)) throw new Error(`${path}: missing contact action`);
       if (html.includes('MISSING_MESSAGE') || html.includes('NEXT_HTTP_ERROR_FALLBACK;500')) throw new Error(`${path}: rendering error`);
       checked++;
     }

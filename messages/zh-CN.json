@@ -19,7 +19,8 @@
       "caseStudies": "案例",
       "sectors": "行业",
       "method": "方法",
-      "contact": "联系"
+      "contact": "联系",
+      "article": "文章"
     },
     "hero": {
       "kicker": "AI 系统工作室",
@@ -27,7 +28,7 @@
       "subtitle": "我们为需要在实际业务中实现自动化、搜索和决策支持的团队，设计并部署私有 AI 系统。",
       "primaryCta": "查看能力",
       "secondaryCta": "公司简介",
-      "panelLabel": "当前工作模式",
+      "panelLabel": "运营模式",
       "panelStatus": "正在设计生产级 AI 系统"
     },
     "stats": [
@@ -36,8 +37,8 @@
         "label": "适用于敏感企业数据的部署模式"
       },
       {
-        "value": "4-8 周",
-        "label": "进入生产规划前的常见原型周期"
+        "value": "AI 开发技术",
+        "label": "建议示例：Python · PyTorch · LangChain · OpenAI API"
       },
       {
         "value": "评估优先",
@@ -55,19 +56,27 @@
       "items": [
         {
           "title": "企业知识引擎",
-          "description": "私有 RAG 系统，连接政策、文档、工单、数据库和团队知识，并提供可追溯来源的回答。"
+          "description": "私有 RAG 系统连接企业文档、数据库、政策和内部知识，提供可追溯引用的答案。"
         },
         {
           "title": "智能体运营",
-          "description": "能够规划、调用工具、准备工作并在正确节点交给人工审批的 AI 智能体。"
+          "description": "AI 智能体自动化工作流程、连接工具，并协助团队处理运营任务和审批。"
         },
         {
           "title": "模型定制",
-          "description": "面向专业团队的领域适配、提示系统、微调策略和评估数据集。"
+          "description": "面向专业 AI 系统的领域适配、提示词工程、微调策略和评估。"
         },
         {
           "title": "多模态智能",
-          "description": "面向复杂运营数据的视觉、文档、音频和工作流系统。"
+          "description": "处理文档、图像、音频和复杂运营数据的 AI 系统。"
+        },
+        {
+          "title": "私有 AI 部署",
+          "description": "面向 VPC、本地基础设施及敏感企业数据的安全 AI 部署架构。"
+        },
+        {
+          "title": "AI 分析与决策支持",
+          "description": "借助 AI 分析数据、生成智能报告、发现业务洞察，并支持决策工作流程。"
         }
       ]
     },
@@ -139,34 +148,57 @@
       "company": "高科技 AI 系统公司。",
       "contactTitle": "联系",
       "emailLabel": "邮箱",
-      "email": "studio@nativelab.ai",
+      "email": "Info@nativelab.ai",
       "phoneLabel": "电话",
-      "phone": "+66 2 026 0198",
-      "phoneHref": "tel:+6620260198",
+      "phone": "+856 20 9966 1969",
+      "phoneHref": "tel:+8562099661969",
       "addressLabel": "地址",
       "address": "Bangkok AI Systems Studio, Pathum Wan, Bangkok 10330",
       "addressHref": "https://maps.google.com/?q=Pathum%20Wan%20Bangkok%2010330",
       "socialTitle": "社交媒体",
       "socials": [
         {
-          "label": "LinkedIn",
-          "href": "https://www.linkedin.com/company/nativelab-ai",
-          "icon": "linkedin"
+          "label": "Facebook",
+          "icon": "facebook"
         },
         {
-          "label": "X",
-          "href": "https://x.com/nativelabai",
-          "icon": "x"
+          "label": "TikTok",
+          "icon": "tiktok"
         },
         {
-          "label": "GitHub",
-          "href": "https://github.com/nativelab-ai",
-          "icon": "github"
+          "label": "YouTube",
+          "icon": "youtube"
+        }
+      ]
+    },
+    "impact": {
+      "kicker": "为什么选择 NATIVE AI",
+      "title": "为实际业务价值而构建",
+      "body": "了解 NATIVE AI 如何融合实用工程、安全基础设施、智能自动化和可衡量评估，交付面向业务的 AI 系统。",
+      "items": [
+        {
+          "title": "工作流程优先的 AI",
+          "description": "围绕真实业务流程、运营需求和可衡量目标设计 AI 解决方案。"
         },
         {
-          "label": "网站",
-          "href": "https://nativelab.ai",
-          "icon": "website"
+          "title": "设计即安全",
+          "description": "私有 AI 架构，具备受控数据访问、安全边界和人工监督。"
+        },
+        {
+          "title": "可信知识",
+          "description": "连接企业信息的知识系统，提供可追溯来源、可验证的答案。"
+        },
+        {
+          "title": "智能自动化",
+          "description": "AI 智能体帮助团队准备工作、简化重复流程并支持运营决策。"
+        },
+        {
+          "title": "文档智能",
+          "description": "智能文档处理、结构化信息提取及专家辅助审核流程。"
+        },
+        {
+          "title": "可衡量的成果",
+          "description": "以评估驱动 AI 开发，持续监控质量、收集反馈并不断改进。"
         }
       ]
     }
@@ -194,19 +226,34 @@
       "cardsTitle": "公司特征",
       "cards": [
         {
-          "eyebrow": "使命",
-          "title": "让 AI 在运营中真正有用",
-          "description": "我们围绕人们已经在做的工作构建系统：搜索知识、准备决策、审查异常，并通过安全工作流推进任务。"
+          "eyebrow": "我们的使命",
+          "title": "让 AI 在实际运营中发挥价值",
+          "description": "我们围绕真实业务流程构建 AI 系统，帮助团队获取知识、自动化任务并作出更好的决策。"
         },
         {
-          "eyebrow": "工作室模式",
-          "title": "小型专家团队，贴近工作流",
-          "description": "产品策略、设计、模型工程与部署规划同步推进，让系统自然融入企业。"
+          "eyebrow": "我们的愿景",
+          "title": "让每个组织用上实用 AI",
+          "description": "我们期待企业能够充满信心地采用安全、智能、可靠的 AI 解决方案。"
         },
         {
-          "eyebrow": "标准",
-          "title": "不做只适合演示的系统",
-          "description": "每个项目从一开始就围绕评估、数据边界、升级处理、监控及上线后的责任归属进行设计。"
+          "eyebrow": "团队模式",
+          "title": "精干专家团队，贴近工作流程",
+          "description": "我们的团队融合 AI 工程、产品设计及部署规划，构建适合业务需求的系统。"
+        },
+        {
+          "eyebrow": "我们的标准",
+          "title": "超越演示系统",
+          "description": "我们重视 AI 开发中的安全、可靠性、评估、监控和长期运营准备。"
+        },
+        {
+          "eyebrow": "核心价值",
+          "title": "负责任的创新",
+          "description": "我们重视透明、协作、数据隐私、问责，以及以人为本的 AI 开发。"
+        },
+        {
+          "eyebrow": "我们的方法",
+          "title": "从概念到生产",
+          "description": "我们的开发方法涵盖需求探索、方案设计、原型、评估、部署及持续改进。"
         }
       ],
       "rowsKicker": "方法",
@@ -228,27 +275,12 @@
           "description": "系统上线后，我们定义提示词、数据集、审批、监控和改进周期的负责人。"
         }
       ],
-      "proofKicker": "证明",
-      "proofTitle": "公司能力信号",
-      "proof": [
-        {
-          "sector": "知识工作",
-          "title": "作为 AI 系统的公司记忆",
-          "description": "把政策、标准操作规程、工单、文档和运营数据连接成私有知识层。",
-          "outcome": "内部搜索更快，答案可追溯。"
-        },
-        {
-          "sector": "运营",
-          "title": "AI 辅助工作准备",
-          "description": "智能体准备任务、起草摘要、路由异常，并让人控制最终决策。",
-          "outcome": "降低手工处理，同时保留监督。"
-        }
-      ],
       "ctaKicker": "下一步",
       "ctaTitle": "需要详细能力地图？",
       "ctaBody": "查看我们设计的 AI 系统，从知识引擎到智能体运营和评估流水线。",
       "ctaHref": "/capabilities",
-      "ctaLabel": "查看能力"
+      "ctaLabel": "查看能力",
+      "cardsNote": "公司简介文案提案 — 待公司批准。"
     },
     "capabilities": {
       "slug": "capabilities",
@@ -290,6 +322,16 @@
           "eyebrow": "多模态",
           "title": "文档, 图像和音频智能",
           "description": "对复杂的运营内容进行分类、提取、总结和路由。"
+        },
+        {
+          "eyebrow": "集成",
+          "title": "AI 集成与自动化",
+          "description": "将 AI 连接到内部 API、数据库及业务应用，支持互联工作流程。"
+        },
+        {
+          "eyebrow": "私有 AI",
+          "title": "私有 AI 系统",
+          "description": "设计私有 AI 部署架构，考虑访问控制、数据边界及企业安全。"
         }
       ],
       "rowsKicker": "方法",
@@ -309,22 +351,6 @@
           "label": "强化系统",
           "title": "从原型走向受治理系统",
           "description": "我们加入监控、审计记录、用户反馈、回退路径和持续改进的运营模式。"
-        }
-      ],
-      "proofKicker": "证明",
-      "proofTitle": "代表性工作",
-      "proof": [
-        {
-          "sector": "合规",
-          "title": "政策知识引擎",
-          "description": "面向政策、控制措施和审核问题的安全助手，回答带来源上下文。",
-          "outcome": "减少搜索时间，让审查证据更清晰。"
-        },
-        {
-          "sector": "客户运营",
-          "title": "客服工作流智能体",
-          "description": "智能体准备案例摘要，推荐操作，并把敏感案例升级给人员处理。",
-          "outcome": "重复工作流的处理更一致。"
         }
       ],
       "ctaKicker": "下一步",
@@ -373,6 +399,16 @@
           "eyebrow": "控制",
           "title": "监控和评估",
           "description": "跟踪质量、延迟、幻觉模式、升级处理事件、反馈和回归测试风险。"
+        },
+        {
+          "eyebrow": "集成",
+          "title": "API 与工具集成",
+          "description": "将 AI 能力连接到现有企业应用、内部 API、数据库和业务自动化系统。"
+        },
+        {
+          "eyebrow": "安全",
+          "title": "安全与治理",
+          "description": "应用访问控制、审计日志、数据保护边界和人工监督，支持安全的企业 AI 运营。"
         }
       ],
       "rowsKicker": "方法",
@@ -394,27 +430,50 @@
           "description": "我们创建测试集、失败分类体系和回归检查，让生产行为可观察。"
         }
       ],
-      "proofKicker": "证明",
-      "proofTitle": "架构模式",
-      "proof": [
-        {
-          "sector": "安全搜索",
-          "title": "权限感知检索",
-          "description": "用户只能检索有权访问的内容，同时答案保留来源上下文。",
-          "outcome": "在不绕过治理的情况下改善知识访问。"
-        },
-        {
-          "sector": "智能体控制",
-          "title": "审批门控自动化",
-          "description": "智能体可准备并推荐工作，而人在敏感工作流中审批最终操作。",
-          "outcome": "兼顾自动化速度和运营控制。"
-        }
-      ],
       "ctaKicker": "下一步",
       "ctaTitle": "想了解实际应用模式？",
       "ctaBody": "查看合规、运营、研究和商业团队的代表性案例研究。",
       "ctaHref": "/case-studies",
-      "ctaLabel": "查看案例研究"
+      "ctaLabel": "查看案例研究",
+      "workflow": {
+        "trail": "按权限检索 → 协调与模型路由 → 评估 → 人工审批 → 受控执行",
+        "boundary": "受控数据访问边界",
+        "rest": "保留来源引用、审核路径、日志和评分卡，以支持追溯。",
+        "stages": [
+          {
+            "title": "检索与权限",
+            "description": "连接文档及数据库，同时保留访问规则和来源引用。"
+          },
+          {
+            "title": "智能体与模型路由",
+            "description": "协调任务和工具，根据成本、延迟、准确性及隐私选择模型。"
+          },
+          {
+            "title": "监控与评估",
+            "description": "检查质量、延迟、失败模式和回归风险。"
+          },
+          {
+            "title": "人工审批",
+            "description": "暂停敏感操作，依据政策及流程风险进行人工审核。"
+          },
+          {
+            "title": "受控执行",
+            "description": "执行获批操作，并保留日志、反馈及持续监控。"
+          }
+        ],
+        "values": [
+          "仅检索获准访问的信息，并保留来源上下文。",
+          "协调任务并选择适合流程的模型。",
+          "评估输出质量并在推进前监控错误。",
+          "敏感操作需明确获得人工审批。",
+          "演示获批操作，保留日志及反馈以便持续评估。"
+        ],
+        "demo": "流程演示 · 非实时系统状态",
+        "approval": "模拟审批",
+        "pending": "待处理",
+        "done": "完成"
+      },
+      "cardsNote": "集成与安全属于建议的架构层；实施细节需要确认。"
     },
     "case-studies": {
       "slug": "case-studies",
@@ -456,6 +515,16 @@
           "eyebrow": "商业",
           "title": "库存推理助手",
           "description": "为规划团队整合产品、需求和运营信号的决策支持层。"
+        },
+        {
+          "eyebrow": "支持",
+          "title": "客户支持助手",
+          "description": "利用 AI 检索知识、分类请求、起草回复并升级处理。"
+        },
+        {
+          "eyebrow": "分析",
+          "title": "业务分析助手",
+          "description": "利用 AI 辅助报告汇总业务数据、识别趋势并支持决策。"
         }
       ],
       "rowsKicker": "方法",
@@ -477,33 +546,22 @@
           "description": "扩展使用前，我们定义监控、责任归属、反馈闭环和运营流程。"
         }
       ],
-      "proofKicker": "证明",
-      "proofTitle": "精选结果",
-      "proof": [
-        {
-          "sector": "合规",
-          "title": "更快发现证据",
-          "description": "政策答案保持与来源上下文的连接，审核人员可以验证而不是从零开始搜索。",
-          "outcome": "减少审核周期中的手工搜索。"
-        },
-        {
-          "sector": "运营",
-          "title": "案例准备更一致",
-          "description": "智能体使用同一套业务规则跨团队准备摘要和后续步骤。",
-          "outcome": "降低重复运营工作中的差异。"
-        },
-        {
-          "sector": "研究",
-          "title": "结构化文档审核",
-          "description": "长文档被提取成一致字段、比较，并路由给专家审核。",
-          "outcome": "专家花更多时间判断，少花时间整理。"
-        }
-      ],
       "ctaKicker": "下一步",
       "ctaTitle": "有类似工作流？",
       "ctaBody": "发送流程、数据来源、用户和风险约束。我们可以规划第一条 AI 系统路径。",
       "ctaHref": "/contact",
-      "ctaLabel": "开始讨论"
+      "ctaLabel": "开始讨论",
+      "illustrativeLabel": "示例应用场景",
+      "heroNetwork": {
+        "label": "AI 工作流程网络",
+        "summary": "私有知识 → AI 智能体 → 审核 → 获批行动",
+        "descriptions": [
+          "检索文档和数据，同时保留来源上下文。",
+          "协调 AI 推理、任务与工具使用。",
+          "检查输出质量，并请求人工审核。",
+          "执行获批工作流程，并进行受控交接。"
+        ]
+      }
     },
     "contact": {
       "slug": "contact",
@@ -529,17 +587,38 @@
         {
           "eyebrow": "新项目",
           "title": "讨论 AI 系统",
-          "description": "分享工作流、用户、数据来源、当前工具，以及第一个原型应证明什么。"
+          "description": "分享工作流、用户、数据来源、当前工具，以及第一个原型应证明什么。",
+          "action": "讨论项目"
         },
         {
           "eyebrow": "技术评审",
           "title": "评估现有 AI 项目",
-          "description": "对现有原型、RAG 系统或智能体工作流进行评估、风险与生产部署规划审查。"
+          "description": "对现有原型、RAG 系统或智能体工作流进行评估、风险与生产部署规划审查。",
+          "action": "申请评审"
         },
         {
           "eyebrow": "合作",
           "title": "与 NativeLab AI 一起构建",
-          "description": "适用于需要专业 AI 系统合作伙伴的产品团队、咨询公司与运营方。"
+          "description": "适用于需要专业 AI 系统合作伙伴的产品团队、咨询公司与运营方。",
+          "action": "洽谈合作"
+        },
+        {
+          "eyebrow": "咨询",
+          "title": "AI 咨询",
+          "description": "讨论 AI 应用、技术可行性及实施方法。",
+          "action": "申请咨询"
+        },
+        {
+          "eyebrow": "支持",
+          "title": "技术支持",
+          "description": "请求现有项目的技术协助或后续跟进。",
+          "action": "请求支持"
+        },
+        {
+          "eyebrow": "预约请求",
+          "title": "申请会议",
+          "description": "安排讨论项目需求、架构或合作机会。",
+          "action": "发送会议请求"
         }
       ],
       "rowsKicker": "方法",
@@ -561,8 +640,6 @@
           "description": "定义成功的原型在生产环境规划前需要证明什么。"
         }
       ],
-      "proofKicker": "证明",
-      "proofTitle": "合作适配性",
       "proof": [
         {
           "sector": "最佳匹配",
@@ -580,8 +657,9 @@
       "ctaKicker": "下一步",
       "ctaTitle": "发送工作流简报",
       "ctaBody": "请通过邮件发送流程、数据来源、团队和预期成果。我们会回复合适的下一步。",
-      "ctaHref": "mailto:studio@nativelab.ai",
-      "ctaLabel": "发送邮件给 NativeLab AI"
+      "ctaHref": "mailto:Info@nativelab.ai",
+      "ctaLabel": "发送邮件给 NativeLab AI",
+      "emailTemplate": "姓名 / 公司：\n流程或需求：\n相关系统与数据：\n联系方式：\n方便的会议时间："
     }
   },
   "Visual": {
@@ -629,12 +707,258 @@
     "toolAction": "中执行操作"
   },
   "Chat": {
-    "status": "联系我们的团队",
-    "greeting": "您好 👋 有什么可以帮您？请选择下方联系方式，与我们讨论您的项目。",
-    "email": "电子邮件",
-    "phone": "电话",
-    "contact": "联系",
     "open": "打开联系窗口",
     "close": "关闭联系窗口"
+  },
+  "Footer": {
+    "navigation": "网站导航",
+    "rights": "保留所有权利。",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "unavailable": "官方社交账号即将公布。"
+  },
+  "Articles": {
+    "sortLabel": "文章排序",
+    "sortRecent": "最新",
+    "sortTitle": "按标题",
+    "label": "ARTICLE",
+    "heroLead": "Ideas that move",
+    "heroAccent": "AI forward",
+    "intro": "Practical insights, technical guides, and real-world stories from the NativeLab AI team.",
+    "edition": "ENGINEERING · STRATEGY · REAL WORK",
+    "search": "Search articles, topics, or keywords...",
+    "searchLabel": "Search articles",
+    "clear": "Clear search",
+    "submit": "Search",
+    "categories": {
+      "all": "All",
+      "technology": "Technology",
+      "use-case": "Use Case",
+      "research": "Research",
+      "guide": "Guide",
+      "industry": "Industry",
+      "company": "Company"
+    },
+    "filterLabel": "Filter articles by category",
+    "latest": "Latest Insights",
+    "featured": "Featured perspectives",
+    "results": "{count} articles",
+    "emptyTitle": "No articles found",
+    "emptyBody": "Try a different keyword or explore all categories.",
+    "reset": "Show all articles",
+    "draft": "Editorial draft",
+    "unpublished": "Not yet published",
+    "reading": "{minutes} min read",
+    "read": "Read article",
+    "back": "Back to articles",
+    "toc": "In this article",
+    "related": "Continue exploring",
+    "share": "Share article",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "copyError": "Unable to copy. Select and copy the link below.",
+    "shareError": "Sharing is unavailable. Copy the link instead.",
+    "draftNotice": "Editorial preview — proposed content for review. These articles describe approaches and illustrative scenarios, not verified client projects or measured results. Publication dates and author credits will appear after approval.",
+    "englishEdition": "This article is available in English and Thai. English edition shown.",
+    "takeaway": "Key takeaway",
+    "coverAlt": "Abstract green technology illustration for {title}",
+    "home": "Home",
+    "linkLabel": "Article link"
+  },
+  "Assistant": {
+    "intro": "Your next AI workflow starts with us.",
+    "sub": "Verify your Email address to chat with the NATIVE AI assistant.",
+    "first": "First name",
+    "surname": "Surname",
+    "consent": "I agree to use my name and email for verification, and to send my chat messages to the AI provider under the policy below.",
+    "policy": "Privacy & retention",
+    "policyText": "Your name and Email address are used for verification. Resend delivers the code. Chat messages are sent to OpenAI to generate replies. Avoid secrets or sensitive records. Profiles are deleted after 30 days of inactivity; messages after 30 days; sign-in sessions expire after 7 days. Expired records are removed on the next service request. You can erase your data below. Provider retention policies also apply.",
+    "sendCode": "Continue",
+    "verifyTitle": "Check your Email",
+    "verifyText": "Enter the six-digit code from your email. It expires in 10 minutes. Five attempts are allowed per code.",
+    "code": "Verification code",
+    "verify": "Verify & start chatting",
+    "resend": "Resend code",
+    "change": "Use another email",
+    "seconds": "seconds",
+    "welcome": "Hi, {name}. I’m the NATIVE AI assistant. Tell me about the workflow you want to improve.",
+    "placeholder": "Ask about your AI workflow…",
+    "send": "Send message",
+    "typing": "The assistant is responding…",
+    "reset": "New conversation",
+    "resetConfirm": "Delete this conversation?",
+    "yes": "Confirm",
+    "cancel": "Cancel",
+    "logout": "Sign out",
+    "erase": "Erase my data",
+    "eraseConfirm": "Delete your profile, sessions, and all chat history?",
+    "note": "AI-generated answers can be inaccurate. Please verify important details.",
+    "unavailable": "The assistant is not available yet. Contact our team by email while we finish setting up verification and AI services.",
+    "contact": "Email our team",
+    "loading": "Checking your secure session…",
+    "verified": "Email verified",
+    "register": "Register",
+    "confirm": "Verify",
+    "chat": "Chat",
+    "errors": {
+      "unavailable": "The service is not configured yet. Please contact our team.",
+      "invalid": "Please check the form and try again.",
+      "invalidRequest": "无法读取请求。请刷新页面后重试。",
+      "invalidName": "Enter a valid first name and surname (up to 70 characters).",
+      "consentRequired": "Privacy consent is required.",
+      "invalidCode": "This code is incorrect, expired, or has reached its attempt limit. Request a new code.",
+      "cooldown": "Please wait before requesting another code.",
+      "rateLimited": "Too many attempts. Please wait and try again.",
+      "emailFailed": "We could not send the email. Please try again later.",
+      "aiFailed": "The response was interrupted. Your sent message is saved; please try again.",
+      "unauthorized": "Your session has expired. Please verify your email again.",
+      "busy": "A response is still being prepared. Please wait.",
+      "tooLong": "Messages must contain 1–2,000 characters.",
+      "forbidden": "Please refresh the page and try again.",
+      "invalidEmail": "Enter a valid email address.",
+      "aiUnavailable": "AI is not configured. Set server credentials or enable development Mock AI Mode.",
+      "invalidInquiry": "Enter your inquiry (1–4,000 characters) and keep the subject under 160 characters.",
+      "guestExpired": "Your chat session expired. Select Start AI Chat to begin again."
+    },
+    "progress": "Registration progress",
+    "validation": {
+      "required": "Please complete this field.",
+      "code": "Enter the six-digit verification code.",
+      "consent": "Please give privacy consent to continue.",
+      "email": "Enter a valid Email address."
+    },
+    "email": "Email",
+    "testEmail": "TEST MODE · Email is not sent. Retrieve your OTP using the local server CLI.",
+    "mockLabel": "Mock AI",
+    "mockMode": "MOCK AI · Scripted interface test. No live AI requests are made.",
+    "aiUnavailable": "AI is not configured. Set server credentials or enable development Mock AI Mode.",
+    "expires": "Code expires in {seconds} seconds.",
+    "expired": "Code expired. Request a new code.",
+    "mockResponse": "Mock AI — scripted test response, not a live AI answer. NativeLab AI designs private AI systems. Services described on the site include {services}. Contact {email} or {phone} to discuss your workflow. Case-study examples are illustrative, not verified client results.",
+    "flow": {
+      "welcome": "Welcome to NativeLab AI",
+      "help": "How can we help you today?",
+      "start": "Start AI Chat",
+      "chatDescription": "Ask our AI assistant about NativeLab AI.",
+      "contact": "Contact Us",
+      "contactDescription": "Send an inquiry to our team.",
+      "back": "Back to Welcome",
+      "subject": "Subject (optional)",
+      "message": "Message / Project Inquiry",
+      "messagePlaceholder": "Tell us about your project, questions, or how we can help.",
+      "guestWelcome": "Hello! Ask us about NativeLab AI and our services.",
+      "guestStatus": "AI assistant",
+      "contactIntro": "Tell us how we can help",
+      "verifyText": "Enter the six-digit OTP to verify your Email before submitting your inquiry.",
+      "sent": "Your message has been sent!",
+      "sentDescription": "Thank you for contacting NativeLab AI. Our team will review your inquiry and get back to you.",
+      "testSaved": "Test inquiry saved",
+      "testDescription": "Your Email was verified and your inquiry was saved locally. TEST MODE does not send email notifications to our team.",
+      "pending": "Inquiry saved · notification pending",
+      "pendingDescription": "Your verified inquiry was saved, but the company email notification has not been confirmed. Retry safely below.",
+      "retry": "Retry notification",
+      "submitting": "Submitting your inquiry…",
+      "policy": "We use your contact details to verify your Email and handle your inquiry. Contact records are retained for 30 days. Anonymous chat history expires after 24 hours. Do not share sensitive information. TEST MODE and Mock AI remain local; no email or AI provider is contacted. In live mode, chat messages and recent conversation history are sent to the configured AI provider; contact Email and inquiries are sent through the configured email provider.",
+      "verifyButton": "Verify and submit inquiry",
+      "progress": "Contact request steps",
+      "invalidInquiry": "Enter your inquiry (1–4,000 characters) and keep the subject under 160 characters.",
+      "status": "AI assistant · Chat or contact our team",
+      "consent": "I consent to using my name, Email and inquiry to verify my Email and respond to my request, according to the privacy notice."
+    }
+  },
+  "Legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "sections": [
+        [
+          "Information we collect",
+          "If you use the AI assistant, we request your first name, surname, Email address, and consent. We store your verified profile, chat messages, and session information to provide the service. Security controls also process request information to limit abuse."
+        ],
+        [
+          "How information is used",
+          "Your email is used for verification. Email delivery uses Resend, and AI responses use OpenAI. Chat text is sent to the AI provider to generate a response. Do not submit passwords, confidential company documents, or sensitive personal information. Provider privacy policies apply to their processing."
+        ],
+        [
+          "Retention and controls",
+          "Chat messages and inactive profiles are removed after 30 days when the service next performs cleanup. Authentication sessions expire after 7 days; verification codes expire after 10 minutes. You can reset your conversation, sign out, or delete your assistant profile and associated chats in the assistant. These actions do not control a provider’s independent retention."
+        ],
+        [
+          "Cookies and contact",
+          "The site uses cookies for language preferences and assistant authentication. For privacy questions or requests, email Info@nativelab.ai. This notice describes the website and assistant; any separate client engagement requires its own agreed data arrangements."
+        ]
+      ]
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "sections": [
+        [
+          "Using this website",
+          "This website provides information about NATIVE AI and a conversational assistant. Use it lawfully and do not attempt to bypass verification, overload the service, or access another person’s account."
+        ],
+        [
+          "AI-generated information",
+          "Assistant responses may be incomplete or incorrect. Review answers before relying on them. The assistant does not approve business decisions or execute actions on your behalf. Website examples are illustrative and are not live operational status."
+        ],
+        [
+          "Content and engagements",
+          "Respect the rights associated with website content and branding. Information on this website does not create a service agreement; project scope, fees, responsibilities, and delivery terms must be agreed separately."
+        ],
+        [
+          "Availability and questions",
+          "Features and availability may change. Do not submit confidential or sensitive information through the assistant. Contact Info@nativelab.ai for questions about website use or a proposed engagement."
+        ]
+      ]
+    }
+  },
+  "AssistantEmail": {
+    "subject": "Your NATIVE AI verification code",
+    "body": "Your NATIVE AI verification code is {code}. It expires in 10 minutes. Do not share it. If you did not request this, ignore this email."
+  },
+  "CapabilitiesExperience": {
+    "titleLead": "企业 AI，",
+    "titleAccent": "为您的业务运营而构建。",
+    "description": "连接企业私有知识，自动化跨团队工作，并将 AI 集成到现有系统。",
+    "primary": "讨论您的项目",
+    "secondary": "探索能力",
+    "diagramLabel": "互联的 AI 工作流",
+    "diagramNote": "从企业信息到经过审核的行动。",
+    "source": "企业知识",
+    "sourceDetail": "文档 · 数据库 · 政策",
+    "core": "AI 协调",
+    "coreDetail": "检索 · 授权工具 · 审核",
+    "action": "业务工作流",
+    "actionDetail": "连接企业应用",
+    "boundary": "受控的数据访问",
+    "review": "人工审批",
+    "diagramCaption": "架构概览",
+    "servicesIntro": "六项能力，一个互联方案。",
+    "servicesBody": "从重要的工作出发，围绕数据、工具和团队组合适当的能力。",
+    "deliverable": "交付示例",
+    "deliverables": [
+      "带来源引用的内部搜索体验。",
+      "连接工具并包含审批节点的工作流。",
+      "面向任务的提示词与评估策略。",
+      "供专家审核的结构化提取信息。",
+      "连接内部应用的 AI 工作流。",
+      "明确权限和数据边界的部署设计。"
+    ],
+    "deliveryIntro": "从范围定义到实际运营。",
+    "deliveryBody": "明确工作流，构建核心，并为实际运营做好准备。",
+    "receives": "您将获得",
+    "outputs": [
+      "明确的工作流、数据源和成功标准。",
+      "包含权限和审核流程的可用原型。",
+      "监控、审计记录和运营模型。"
+    ],
+    "ctaTitle": "从您的工作流开始。",
+    "ctaBody": "告诉我们团队在哪些工作上花费时间，知识在哪里流失，以及哪些系统需要互联。",
+    "technology": "探索系统架构"
+  },
+  "ContactHero": {
+    "titleStart": "开启",
+    "titleHighlight": "切合需求的交流",
+    "titleEnd": "与 NativeLab AI 携手。",
+    "description": "告诉我们您的目标、挑战或想法。我们的团队愿与您探讨如何通过 AI 为业务创造实际价值。",
+    "contactAction": "联系 NativeLab AI"
   }
 }

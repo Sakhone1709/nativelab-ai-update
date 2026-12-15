@@ -1,0 +1,18 @@
+{
+  "protectedTerms": ["AI", "AI Agent", "Agent", "Agentic AI", "RAG", "LLM", "API", "SDK", "VPC", "On-prem", "Cloud", "Private Cloud", "Python", "PyTorch", "LangChain", "OpenAI API", "Machine Learning", "Deep Learning", "Fine-tuning", "Embedding", "Vector Database", "Workflow", "Multimodal"],
+  "contextRules": {
+    "Workflow": "Keep Workflow for a named technical flow or architecture. Translate ordinary business processes naturally.",
+    "Agent": "Keep Agent / AI Agent for software agents, not human representatives.",
+    "ordinaryWords": "Translate security, evaluation, integration, knowledge, development, and applications unless part of a proper technical name.",
+    "brands": "Preserve NativeLab AI / NATIVE AI, OpenAI, Resend, Gmail, and social platform names.",
+    "claims": "Retain proposed, illustrative, and pending-approval qualifications."
+  },
+  "preferredProse": {
+    "security": {"th": "ความปลอดภัย", "lo": "ຄວາມປອດໄພ"},
+    "evaluation": {"th": "การประเมินผล", "lo": "ການປະເມີນຜົນ"},
+    "integration": {"th": "การเชื่อมต่อ", "lo": "ການເຊື່ອມຕໍ່"},
+    "knowledge": {"th": "ความรู้", "lo": "ຄວາມຮູ້"},
+    "development": {"th": "การพัฒนา", "lo": "ການພັດທະນາ"},
+    "applications": {"th": "การประยุกต์ใช้", "lo": "ການນຳໃຊ້"}
+  }
+}

@@ -19,7 +19,8 @@
       "caseStudies": "Dự án tiêu biểu",
       "sectors": "Lĩnh vực",
       "method": "Phương pháp",
-      "contact": "Liên hệ"
+      "contact": "Liên hệ",
+      "article": "Bài viết"
     },
     "hero": {
       "kicker": "Studio hệ thống AI",
@@ -27,7 +28,7 @@
       "subtitle": "Chúng tôi thiết kế và triển khai hệ thống AI riêng tư cho các đội ngũ cần tự động hóa, tìm kiếm và hỗ trợ quyết định trong vận hành thực tế.",
       "primaryCta": "Xem năng lực",
       "secondaryCta": "Hồ sơ công ty",
-      "panelLabel": "Chế độ vận hành hiện tại",
+      "panelLabel": "Phương thức hoạt động",
       "panelStatus": "Thiết kế hệ thống AI cho production"
     },
     "stats": [
@@ -36,8 +37,8 @@
         "label": "Mô hình triển khai cho dữ liệu doanh nghiệp nhạy cảm"
       },
       {
-        "value": "4-8 tuần",
-        "label": "Khung thời gian prototype phổ biến trước khi lập kế hoạch production"
+        "value": "Công nghệ phát triển AI",
+        "label": "Ví dụ đề xuất: Python · PyTorch · LangChain · OpenAI API"
       },
       {
         "value": "Đánh giá trước",
@@ -54,20 +55,28 @@
       "title": "Hạ tầng AI cho quy trình làm việc thực tế",
       "items": [
         {
-          "title": "Công cụ tri thức doanh nghiệp",
-          "description": "Hệ thống RAG riêng tư kết nối chính sách, tài liệu, ticket, cơ sở dữ liệu và tri thức đội ngũ với câu trả lời có dẫn nguồn."
+          "title": "Hệ thống tri thức doanh nghiệp",
+          "description": "Hệ thống RAG riêng tư kết nối tài liệu, cơ sở dữ liệu, chính sách và tri thức nội bộ, với câu trả lời có trích dẫn nguồn."
         },
         {
-          "title": "Vận hành tác tử",
-          "description": "AI agents biết lập kế hoạch, gọi công cụ, chuẩn bị công việc và chuyển giao cho con người phê duyệt đúng thời điểm."
+          "title": "Vận hành bằng tác nhân",
+          "description": "Tác nhân AI tự động hóa quy trình, kết nối công cụ và hỗ trợ đội ngũ xử lý công việc vận hành và phê duyệt."
         },
         {
           "title": "Tùy chỉnh mô hình",
-          "description": "Thích nghi theo domain, hệ thống prompt, chiến lược fine-tuning và bộ dữ liệu đánh giá cho các đội ngũ chuyên môn."
+          "description": "Thích ứng theo lĩnh vực, thiết kế câu lệnh, chiến lược tinh chỉnh và đánh giá cho hệ thống AI chuyên biệt."
         },
         {
           "title": "Trí tuệ đa phương thức",
-          "description": "Hệ thống vision, document, audio và workflow cho công ty có dữ liệu vận hành phức tạp."
+          "description": "Hệ thống AI xử lý tài liệu, hình ảnh, âm thanh và dữ liệu vận hành phức tạp."
+        },
+        {
+          "title": "Triển khai AI riêng tư",
+          "description": "Kiến trúc triển khai AI an toàn trong VPC, hạ tầng tại chỗ và môi trường dữ liệu doanh nghiệp nhạy cảm."
+        },
+        {
+          "title": "Phân tích và hỗ trợ quyết định bằng AI",
+          "description": "Phân tích dữ liệu, báo cáo thông minh, thông tin kinh doanh và quy trình hỗ trợ quyết định bằng AI."
         }
       ]
     },
@@ -139,34 +148,57 @@
       "company": "Công ty hệ thống AI công nghệ cao.",
       "contactTitle": "Liên hệ",
       "emailLabel": "Email",
-      "email": "studio@nativelab.ai",
+      "email": "Info@nativelab.ai",
       "phoneLabel": "Điện thoại",
-      "phone": "+66 2 026 0198",
-      "phoneHref": "tel:+6620260198",
+      "phone": "+856 20 9966 1969",
+      "phoneHref": "tel:+8562099661969",
       "addressLabel": "Địa chỉ",
       "address": "Bangkok AI Systems Studio, Pathum Wan, Bangkok 10330",
       "addressHref": "https://maps.google.com/?q=Pathum%20Wan%20Bangkok%2010330",
       "socialTitle": "Mạng xã hội",
       "socials": [
         {
-          "label": "LinkedIn",
-          "href": "https://www.linkedin.com/company/nativelab-ai",
-          "icon": "linkedin"
+          "label": "Facebook",
+          "icon": "facebook"
         },
         {
-          "label": "X",
-          "href": "https://x.com/nativelabai",
-          "icon": "x"
+          "label": "TikTok",
+          "icon": "tiktok"
         },
         {
-          "label": "GitHub",
-          "href": "https://github.com/nativelab-ai",
-          "icon": "github"
+          "label": "YouTube",
+          "icon": "youtube"
+        }
+      ]
+    },
+    "impact": {
+      "kicker": "VÌ SAO CHỌN NATIVE AI",
+      "title": "Xây dựng để tạo giá trị kinh doanh thực tế",
+      "body": "Khám phá cách NATIVE AI kết hợp kỹ thuật thực tiễn, hạ tầng an toàn, tự động hóa thông minh và đánh giá có thể đo lường để xây dựng AI phục vụ kinh doanh.",
+      "items": [
+        {
+          "title": "AI bắt đầu từ quy trình",
+          "description": "Giải pháp AI thiết kế theo quy trình kinh doanh thực tế, nhu cầu vận hành và mục tiêu đo lường được."
         },
         {
-          "label": "Website",
-          "href": "https://nativelab.ai",
-          "icon": "website"
+          "title": "An toàn ngay từ thiết kế",
+          "description": "Kiến trúc AI riêng tư với kiểm soát truy cập dữ liệu, ranh giới bảo mật và giám sát của con người."
+        },
+        {
+          "title": "Tri thức đáng tin cậy",
+          "description": "Hệ thống tri thức doanh nghiệp kết nối thông tin công ty và đưa ra câu trả lời có nguồn, kiểm chứng được."
+        },
+        {
+          "title": "Tự động hóa thông minh",
+          "description": "Tác nhân AI giúp đội ngũ chuẩn bị công việc, đơn giản hóa quy trình lặp lại và hỗ trợ quyết định vận hành."
+        },
+        {
+          "title": "Xử lý tài liệu thông minh",
+          "description": "Xử lý tài liệu, trích xuất thông tin có cấu trúc và quy trình kiểm duyệt với chuyên gia."
+        },
+        {
+          "title": "Kết quả có thể đo lường",
+          "description": "Phát triển AI dựa trên đánh giá, giám sát chất lượng, vòng phản hồi và cải tiến liên tục."
         }
       ]
     }
@@ -195,18 +227,33 @@
       "cards": [
         {
           "eyebrow": "Sứ mệnh",
-          "title": "Biến AI thành công cụ hữu ích trong vận hành",
-          "description": "Chúng tôi xây dựng theo công việc thực tế: tìm tri thức, chuẩn bị quyết định, xem xét ngoại lệ và chuyển nhiệm vụ qua quy trình an toàn."
+          "title": "Đưa AI vào vận hành thực tế",
+          "description": "Chúng tôi xây dựng AI theo quy trình kinh doanh thực tế, giúp đội ngũ tiếp cận tri thức, tự động hóa công việc và ra quyết định tốt hơn."
         },
         {
-          "eyebrow": "Mô hình studio",
-          "title": "Đội ngũ chuyên gia nhỏ, sát với quy trình",
-          "description": "Chiến lược, thiết kế sản phẩm, kỹ thuật mô hình và kế hoạch triển khai được thực hiện cùng nhau để hệ thống phù hợp với doanh nghiệp sử dụng."
+          "eyebrow": "Tầm nhìn",
+          "title": "AI thiết thực cho mọi tổ chức",
+          "description": "Chúng tôi hướng tới tương lai nơi doanh nghiệp tự tin áp dụng AI an toàn, thông minh và đáng tin cậy."
+        },
+        {
+          "eyebrow": "Mô hình đội ngũ",
+          "title": "Nhóm chuyên gia nhỏ, sát quy trình",
+          "description": "Đội ngũ kết hợp kỹ thuật AI, thiết kế sản phẩm và kế hoạch triển khai để xây dựng hệ thống phù hợp nhu cầu kinh doanh."
         },
         {
           "eyebrow": "Tiêu chuẩn",
-          "title": "Không chỉ dừng ở bản demo",
-          "description": "Mỗi dự án đều tính đến đánh giá, ranh giới dữ liệu, chuyển cấp, giám sát và trách nhiệm sau khi ra mắt."
+          "title": "Vượt ra ngoài hệ thống trình diễn",
+          "description": "Chúng tôi ưu tiên bảo mật, độ tin cậy, đánh giá, giám sát và khả năng vận hành lâu dài khi phát triển AI."
+        },
+        {
+          "eyebrow": "Giá trị cốt lõi",
+          "title": "Đổi mới có trách nhiệm",
+          "description": "Chúng tôi coi trọng minh bạch, hợp tác, quyền riêng tư dữ liệu, trách nhiệm giải trình và AI lấy con người làm trung tâm."
+        },
+        {
+          "eyebrow": "Cách tiếp cận",
+          "title": "Từ ý tưởng đến vận hành",
+          "description": "Quá trình phát triển gồm khám phá, thiết kế giải pháp, tạo mẫu, đánh giá, triển khai và cải tiến liên tục."
         }
       ],
       "rowsKicker": "Phương pháp",
@@ -228,27 +275,12 @@
           "description": "Xác định người quản lý câu lệnh, bộ dữ liệu, phê duyệt, giám sát và chu kỳ cải tiến khi hệ thống đi vào hoạt động."
         }
       ],
-      "proofKicker": "Minh chứng",
-      "proofTitle": "Dấu ấn năng lực",
-      "proof": [
-        {
-          "sector": "Công việc tri thức",
-          "title": "Bộ nhớ doanh nghiệp dưới dạng hệ thống AI",
-          "description": "Kết nối chính sách, quy trình chuẩn, phiếu yêu cầu, tài liệu và dữ liệu vận hành thành lớp tri thức riêng tư.",
-          "outcome": "Tìm kiếm nội bộ nhanh hơn với câu trả lời có thể truy nguồn."
-        },
-        {
-          "sector": "Vận hành",
-          "title": "Chuẩn bị công việc với AI",
-          "description": "Tác tử chuẩn bị nhiệm vụ, soạn tóm tắt, chuyển ngoại lệ và giữ quyền quyết định cuối cùng cho con người.",
-          "outcome": "Giảm thao tác thủ công mà vẫn duy trì giám sát."
-        }
-      ],
       "ctaKicker": "Bước tiếp theo",
       "ctaTitle": "Cần bản đồ năng lực chi tiết?",
       "ctaBody": "Khám phá các hệ thống AI chúng tôi thiết kế, từ công cụ tri thức đến vận hành tác tử và quy trình đánh giá.",
       "ctaHref": "/capabilities",
-      "ctaLabel": "Xem năng lực"
+      "ctaLabel": "Xem năng lực",
+      "cardsNote": "Nội dung hồ sơ đề xuất — chờ công ty phê duyệt."
     },
     "capabilities": {
       "slug": "capabilities",
@@ -290,6 +322,16 @@
           "eyebrow": "Đa phương thức",
           "title": "Trí tuệ tài liệu, hình ảnh và âm thanh",
           "description": "Hệ thống phân loại, trích xuất, tóm tắt và chuyển thông tin từ nội dung vận hành phức tạp."
+        },
+        {
+          "eyebrow": "Tích hợp",
+          "title": "Tích hợp và tự động hóa AI",
+          "description": "Kết nối AI với API nội bộ, cơ sở dữ liệu và ứng dụng kinh doanh."
+        },
+        {
+          "eyebrow": "AI riêng tư",
+          "title": "Hệ thống AI riêng tư",
+          "description": "Thiết kế triển khai AI riêng tư với kiểm soát truy cập, ranh giới dữ liệu và bảo mật doanh nghiệp."
         }
       ],
       "rowsKicker": "Phương pháp",
@@ -309,22 +351,6 @@
           "label": "Hoàn thiện",
           "title": "Từ bản mẫu đến hệ thống được quản trị",
           "description": "Bổ sung giám sát, dấu vết kiểm toán, phản hồi người dùng, phương án dự phòng và mô hình vận hành để cải tiến liên tục."
-        }
-      ],
-      "proofKicker": "Minh chứng",
-      "proofTitle": "Công việc tiêu biểu",
-      "proof": [
-        {
-          "sector": "Tuân thủ",
-          "title": "Công cụ tri thức chính sách",
-          "description": "Trợ lý an toàn cho chính sách, kiểm soát và câu hỏi rà soát với câu trả lời có nguồn.",
-          "outcome": "Giảm thời gian tìm kiếm, làm rõ bằng chứng rà soát."
-        },
-        {
-          "sector": "Vận hành khách hàng",
-          "title": "Tác tử quy trình hỗ trợ",
-          "description": "Tác tử tóm tắt hồ sơ, đề xuất hành động và chuyển trường hợp nhạy cảm cho nhân viên.",
-          "outcome": "Xử lý nhất quán hơn trong quy trình lặp lại."
         }
       ],
       "ctaKicker": "Bước tiếp theo",
@@ -373,6 +399,16 @@
           "eyebrow": "Kiểm soát",
           "title": "Giám sát và đánh giá",
           "description": "Theo dõi chất lượng, độ trễ, mẫu sai lệch, sự kiện chuyển cấp, phản hồi và nguy cơ hồi quy."
+        },
+        {
+          "eyebrow": "Tích hợp",
+          "title": "Tích hợp API và công cụ",
+          "description": "Kết nối AI với ứng dụng doanh nghiệp, API nội bộ, cơ sở dữ liệu và hệ thống tự động hóa kinh doanh hiện có."
+        },
+        {
+          "eyebrow": "Bảo mật",
+          "title": "Bảo mật và quản trị",
+          "description": "Áp dụng kiểm soát truy cập, nhật ký kiểm toán, ranh giới bảo vệ dữ liệu và giám sát của con người để hỗ trợ vận hành AI an toàn."
         }
       ],
       "rowsKicker": "Phương pháp",
@@ -394,27 +430,50 @@
           "description": "Tạo bộ kiểm thử, phân loại lỗi và kiểm tra hồi quy để quan sát hành vi vận hành."
         }
       ],
-      "proofKicker": "Minh chứng",
-      "proofTitle": "Mẫu kiến trúc",
-      "proof": [
-        {
-          "sector": "Tìm kiếm an toàn",
-          "title": "Truy xuất theo quyền truy cập",
-          "description": "Người dùng chỉ truy xuất nội dung được phép, đồng thời luôn thấy ngữ cảnh nguồn của câu trả lời.",
-          "outcome": "Tiếp cận tri thức tốt hơn mà không bỏ qua quản trị."
-        },
-        {
-          "sector": "Kiểm soát tác tử",
-          "title": "Tự động hóa có cổng phê duyệt",
-          "description": "Tác tử chuẩn bị và đề xuất công việc; con người phê duyệt hành động cuối trong quy trình nhạy cảm.",
-          "outcome": "Tốc độ tự động hóa đi cùng kiểm soát vận hành."
-        }
-      ],
       "ctaKicker": "Bước tiếp theo",
       "ctaTitle": "Cần minh chứng thực tế?",
       "ctaBody": "Khám phá dự án tiêu biểu cho đội ngũ tuân thủ, vận hành, nghiên cứu và thương mại.",
       "ctaHref": "/case-studies",
-      "ctaLabel": "Xem dự án tiêu biểu"
+      "ctaLabel": "Xem dự án tiêu biểu",
+      "workflow": {
+        "trail": "Truy xuất theo quyền → điều phối & định tuyến mô hình → đánh giá → phê duyệt → thực thi có kiểm soát",
+        "boundary": "Ranh giới truy cập dữ liệu có kiểm soát",
+        "rest": "Giữ nguồn tham chiếu, luồng rà soát, nhật ký và bảng đánh giá để truy xuất.",
+        "stages": [
+          {
+            "title": "Truy xuất & phân quyền",
+            "description": "Kết nối tài liệu và cơ sở dữ liệu, giữ quy tắc truy cập và nguồn tham chiếu."
+          },
+          {
+            "title": "Tác nhân & định tuyến mô hình",
+            "description": "Điều phối công việc, công cụ và chọn mô hình theo chi phí, độ trễ, độ chính xác và riêng tư."
+          },
+          {
+            "title": "Giám sát & đánh giá",
+            "description": "Kiểm tra chất lượng, độ trễ, dạng lỗi và rủi ro hồi quy."
+          },
+          {
+            "title": "Con người phê duyệt",
+            "description": "Tạm dừng hành động nhạy cảm để rà soát theo chính sách và rủi ro."
+          },
+          {
+            "title": "Thực thi có kiểm soát",
+            "description": "Thực hiện hành động đã duyệt với nhật ký, phản hồi và giám sát liên tục."
+          }
+        ],
+        "values": [
+          "Chỉ truy xuất thông tin được phép và giữ ngữ cảnh nguồn.",
+          "Điều phối công việc và chọn mô hình phù hợp.",
+          "Đánh giá chất lượng và theo dõi lỗi trước khi chuyển tiếp.",
+          "Yêu cầu con người phê duyệt hành động nhạy cảm.",
+          "Minh họa hành động được duyệt, giữ nhật ký và phản hồi để đánh giá."
+        ],
+        "demo": "Quy trình minh họa · không phải trạng thái trực tiếp",
+        "approval": "Phê duyệt minh họa",
+        "pending": "Đang chờ",
+        "done": "Hoàn tất"
+      },
+      "cardsNote": "Tích hợp và Bảo mật là các lớp kiến trúc đề xuất; chi tiết triển khai cần được xác nhận."
     },
     "case-studies": {
       "slug": "case-studies",
@@ -456,6 +515,16 @@
           "eyebrow": "Thương mại",
           "title": "Trợ lý suy luận tồn kho",
           "description": "Lớp hỗ trợ quyết định kết hợp tín hiệu sản phẩm, nhu cầu và vận hành cho đội ngũ lập kế hoạch."
+        },
+        {
+          "eyebrow": "Hỗ trợ",
+          "title": "Trợ lý hỗ trợ khách hàng",
+          "description": "Quy trình AI truy xuất tri thức, phân loại yêu cầu, soạn câu trả lời và chuyển cấp."
+        },
+        {
+          "eyebrow": "Phân tích",
+          "title": "Trợ lý phân tích kinh doanh",
+          "description": "Báo cáo có AI hỗ trợ tóm tắt dữ liệu kinh doanh, tìm xu hướng và hỗ trợ quyết định."
         }
       ],
       "rowsKicker": "Phương pháp",
@@ -477,33 +546,22 @@
           "description": "Xác định giám sát, trách nhiệm, vòng phản hồi và quy trình vận hành trước khi mở rộng."
         }
       ],
-      "proofKicker": "Minh chứng",
-      "proofTitle": "Kết quả chọn lọc",
-      "proof": [
-        {
-          "sector": "Tuân thủ",
-          "title": "Tìm bằng chứng nhanh hơn",
-          "description": "Câu trả lời chính sách giữ liên kết với ngữ cảnh nguồn để người rà soát xác minh thay vì làm lại từ đầu.",
-          "outcome": "Giảm tìm kiếm thủ công trong chu kỳ rà soát."
-        },
-        {
-          "sector": "Vận hành",
-          "title": "Chuẩn bị hồ sơ nhất quán hơn",
-          "description": "Tác tử soạn tóm tắt và đề xuất bước tiếp theo theo cùng quy tắc kinh doanh giữa các nhóm.",
-          "outcome": "Giảm biến động trong công việc vận hành lặp lại."
-        },
-        {
-          "sector": "Nghiên cứu",
-          "title": "Rà soát tài liệu có cấu trúc",
-          "description": "Tài liệu dài được trích thành trường nhất quán, so sánh và chuyển chuyên gia rà soát.",
-          "outcome": "Chuyên gia tập trung đánh giá thay vì sắp xếp."
-        }
-      ],
       "ctaKicker": "Bước tiếp theo",
       "ctaTitle": "Có quy trình tương tự?",
       "ctaBody": "Gửi quy trình, nguồn dữ liệu, người dùng và ràng buộc rủi ro. Chúng tôi sẽ phác thảo hướng đi đầu tiên.",
       "ctaHref": "/contact",
-      "ctaLabel": "Bắt đầu trao đổi"
+      "ctaLabel": "Bắt đầu trao đổi",
+      "illustrativeLabel": "Tình huống sử dụng minh họa",
+      "heroNetwork": {
+        "label": "Mạng quy trình AI",
+        "summary": "Tri thức riêng tư → tác nhân AI → rà soát → hành động đã duyệt",
+        "descriptions": [
+          "Truy xuất tài liệu và dữ liệu, giữ ngữ cảnh nguồn.",
+          "Điều phối suy luận AI, nhiệm vụ và công cụ.",
+          "Kiểm tra chất lượng đầu ra và yêu cầu con người rà soát.",
+          "Thực hiện quy trình đã duyệt với bàn giao có kiểm soát."
+        ]
+      }
     },
     "contact": {
       "slug": "contact",
@@ -529,17 +587,38 @@
         {
           "eyebrow": "Dự án mới",
           "title": "Trao đổi về hệ thống AI",
-          "description": "Chia sẻ quy trình, người dùng, nguồn dữ liệu, công cụ hiện có và điều bản mẫu đầu tiên cần chứng minh."
+          "description": "Chia sẻ quy trình, người dùng, nguồn dữ liệu, công cụ hiện có và điều bản mẫu đầu tiên cần chứng minh.",
+          "action": "Trao đổi dự án"
         },
         {
           "eyebrow": "Rà soát kỹ thuật",
           "title": "Đánh giá sáng kiến AI hiện có",
-          "description": "Mang bản mẫu, hệ thống RAG hoặc quy trình tác tử để đánh giá, rà soát rủi ro và lập kế hoạch vận hành."
+          "description": "Mang bản mẫu, hệ thống RAG hoặc quy trình tác tử để đánh giá, rà soát rủi ro và lập kế hoạch vận hành.",
+          "action": "Yêu cầu đánh giá"
         },
         {
           "eyebrow": "Hợp tác",
           "title": "Cùng xây dựng với NativeLab AI",
-          "description": "Dành cho đội ngũ sản phẩm, tư vấn và vận hành cần đối tác chuyên sâu về hệ thống AI."
+          "description": "Dành cho đội ngũ sản phẩm, tư vấn và vận hành cần đối tác chuyên sâu về hệ thống AI.",
+          "action": "Trao đổi hợp tác"
+        },
+        {
+          "eyebrow": "Tư vấn",
+          "title": "Tư vấn AI",
+          "description": "Trao đổi ứng dụng AI, tính khả thi kỹ thuật và phương án triển khai.",
+          "action": "Yêu cầu tư vấn"
+        },
+        {
+          "eyebrow": "Hỗ trợ",
+          "title": "Hỗ trợ kỹ thuật",
+          "description": "Yêu cầu hỗ trợ kỹ thuật hoặc theo dõi dự án hiện có.",
+          "action": "Yêu cầu hỗ trợ"
+        },
+        {
+          "eyebrow": "Yêu cầu gặp",
+          "title": "Đề nghị cuộc họp",
+          "description": "Sắp xếp trao đổi yêu cầu dự án, kiến trúc hoặc cơ hội hợp tác.",
+          "action": "Gửi đề nghị gặp"
         }
       ],
       "rowsKicker": "Phương pháp",
@@ -561,8 +640,6 @@
           "description": "Xác định điều bản mẫu thành công cần chứng minh trước khi lập kế hoạch vận hành."
         }
       ],
-      "proofKicker": "Minh chứng",
-      "proofTitle": "Mức độ phù hợp",
       "proof": [
         {
           "sector": "Phù hợp nhất",
@@ -580,8 +657,9 @@
       "ctaKicker": "Bước tiếp theo",
       "ctaTitle": "Gửi bản mô tả quy trình",
       "ctaBody": "Gửi email về quy trình, nguồn dữ liệu, đội ngũ và kết quả mong muốn. Chúng tôi sẽ phản hồi bước tiếp theo phù hợp.",
-      "ctaHref": "mailto:studio@nativelab.ai",
-      "ctaLabel": "Gửi email cho NativeLab AI"
+      "ctaHref": "mailto:Info@nativelab.ai",
+      "ctaLabel": "Gửi email cho NativeLab AI",
+      "emailTemplate": "Tên / Công ty:\nQuy trình hoặc yêu cầu:\nHệ thống và dữ liệu:\nThông tin liên hệ:\nThời gian thuận tiện:"
     }
   },
   "Visual": {
@@ -629,12 +707,258 @@
     "toolAction": "trong công cụ của bạn."
   },
   "Chat": {
-    "status": "Liên hệ đội ngũ",
-    "greeting": "Xin chào 👋 Chúng tôi có thể giúp gì? Chọn kênh liên hệ bên dưới để trao đổi về dự án của bạn.",
-    "email": "Email",
-    "phone": "Điện thoại",
-    "contact": "Liên hệ",
     "open": "Mở cửa sổ liên hệ",
     "close": "Đóng cửa sổ liên hệ"
+  },
+  "Footer": {
+    "navigation": "Điều hướng",
+    "rights": "Bảo lưu mọi quyền.",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản sử dụng",
+    "unavailable": "Các kênh chính thức sẽ sớm được cập nhật."
+  },
+  "Articles": {
+    "sortLabel": "Sắp xếp bài viết",
+    "sortRecent": "Mới nhất",
+    "sortTitle": "Theo tiêu đề",
+    "label": "ARTICLE",
+    "heroLead": "Ideas that move",
+    "heroAccent": "AI forward",
+    "intro": "Practical insights, technical guides, and real-world stories from the NativeLab AI team.",
+    "edition": "ENGINEERING · STRATEGY · REAL WORK",
+    "search": "Search articles, topics, or keywords...",
+    "searchLabel": "Search articles",
+    "clear": "Clear search",
+    "submit": "Search",
+    "categories": {
+      "all": "All",
+      "technology": "Technology",
+      "use-case": "Use Case",
+      "research": "Research",
+      "guide": "Guide",
+      "industry": "Industry",
+      "company": "Company"
+    },
+    "filterLabel": "Filter articles by category",
+    "latest": "Latest Insights",
+    "featured": "Featured perspectives",
+    "results": "{count} articles",
+    "emptyTitle": "No articles found",
+    "emptyBody": "Try a different keyword or explore all categories.",
+    "reset": "Show all articles",
+    "draft": "Editorial draft",
+    "unpublished": "Not yet published",
+    "reading": "{minutes} min read",
+    "read": "Read article",
+    "back": "Back to articles",
+    "toc": "In this article",
+    "related": "Continue exploring",
+    "share": "Share article",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "copyError": "Unable to copy. Select and copy the link below.",
+    "shareError": "Sharing is unavailable. Copy the link instead.",
+    "draftNotice": "Editorial preview — proposed content for review. These articles describe approaches and illustrative scenarios, not verified client projects or measured results. Publication dates and author credits will appear after approval.",
+    "englishEdition": "This article is available in English and Thai. English edition shown.",
+    "takeaway": "Key takeaway",
+    "coverAlt": "Abstract green technology illustration for {title}",
+    "home": "Home",
+    "linkLabel": "Article link"
+  },
+  "Assistant": {
+    "intro": "Your next AI workflow starts with us.",
+    "sub": "Verify your Email address to chat with the NATIVE AI assistant.",
+    "first": "First name",
+    "surname": "Surname",
+    "consent": "I agree to use my name and email for verification, and to send my chat messages to the AI provider under the policy below.",
+    "policy": "Privacy & retention",
+    "policyText": "Your name and Email address are used for verification. Resend delivers the code. Chat messages are sent to OpenAI to generate replies. Avoid secrets or sensitive records. Profiles are deleted after 30 days of inactivity; messages after 30 days; sign-in sessions expire after 7 days. Expired records are removed on the next service request. You can erase your data below. Provider retention policies also apply.",
+    "sendCode": "Continue",
+    "verifyTitle": "Check your Email",
+    "verifyText": "Enter the six-digit code from your email. It expires in 10 minutes. Five attempts are allowed per code.",
+    "code": "Verification code",
+    "verify": "Verify & start chatting",
+    "resend": "Resend code",
+    "change": "Use another email",
+    "seconds": "seconds",
+    "welcome": "Hi, {name}. I’m the NATIVE AI assistant. Tell me about the workflow you want to improve.",
+    "placeholder": "Ask about your AI workflow…",
+    "send": "Send message",
+    "typing": "The assistant is responding…",
+    "reset": "New conversation",
+    "resetConfirm": "Delete this conversation?",
+    "yes": "Confirm",
+    "cancel": "Cancel",
+    "logout": "Sign out",
+    "erase": "Erase my data",
+    "eraseConfirm": "Delete your profile, sessions, and all chat history?",
+    "note": "AI-generated answers can be inaccurate. Please verify important details.",
+    "unavailable": "The assistant is not available yet. Contact our team by email while we finish setting up verification and AI services.",
+    "contact": "Email our team",
+    "loading": "Checking your secure session…",
+    "verified": "Email verified",
+    "register": "Register",
+    "confirm": "Verify",
+    "chat": "Chat",
+    "errors": {
+      "unavailable": "The service is not configured yet. Please contact our team.",
+      "invalid": "Please check the form and try again.",
+      "invalidRequest": "Không thể đọc yêu cầu. Vui lòng tải lại trang và thử lại.",
+      "invalidName": "Enter a valid first name and surname (up to 70 characters).",
+      "consentRequired": "Privacy consent is required.",
+      "invalidCode": "This code is incorrect, expired, or has reached its attempt limit. Request a new code.",
+      "cooldown": "Please wait before requesting another code.",
+      "rateLimited": "Too many attempts. Please wait and try again.",
+      "emailFailed": "We could not send the email. Please try again later.",
+      "aiFailed": "The response was interrupted. Your sent message is saved; please try again.",
+      "unauthorized": "Your session has expired. Please verify your email again.",
+      "busy": "A response is still being prepared. Please wait.",
+      "tooLong": "Messages must contain 1–2,000 characters.",
+      "forbidden": "Please refresh the page and try again.",
+      "invalidEmail": "Enter a valid email address.",
+      "aiUnavailable": "AI is not configured. Set server credentials or enable development Mock AI Mode.",
+      "invalidInquiry": "Enter your inquiry (1–4,000 characters) and keep the subject under 160 characters.",
+      "guestExpired": "Your chat session expired. Select Start AI Chat to begin again."
+    },
+    "progress": "Registration progress",
+    "validation": {
+      "required": "Please complete this field.",
+      "code": "Enter the six-digit verification code.",
+      "consent": "Please give privacy consent to continue.",
+      "email": "Enter a valid Email address."
+    },
+    "email": "Email",
+    "testEmail": "TEST MODE · Email is not sent. Retrieve your OTP using the local server CLI.",
+    "mockLabel": "Mock AI",
+    "mockMode": "MOCK AI · Scripted interface test. No live AI requests are made.",
+    "aiUnavailable": "AI is not configured. Set server credentials or enable development Mock AI Mode.",
+    "expires": "Code expires in {seconds} seconds.",
+    "expired": "Code expired. Request a new code.",
+    "mockResponse": "Mock AI — scripted test response, not a live AI answer. NativeLab AI designs private AI systems. Services described on the site include {services}. Contact {email} or {phone} to discuss your workflow. Case-study examples are illustrative, not verified client results.",
+    "flow": {
+      "welcome": "Welcome to NativeLab AI",
+      "help": "How can we help you today?",
+      "start": "Start AI Chat",
+      "chatDescription": "Ask our AI assistant about NativeLab AI.",
+      "contact": "Contact Us",
+      "contactDescription": "Send an inquiry to our team.",
+      "back": "Back to Welcome",
+      "subject": "Subject (optional)",
+      "message": "Message / Project Inquiry",
+      "messagePlaceholder": "Tell us about your project, questions, or how we can help.",
+      "guestWelcome": "Hello! Ask us about NativeLab AI and our services.",
+      "guestStatus": "AI assistant",
+      "contactIntro": "Tell us how we can help",
+      "verifyText": "Enter the six-digit OTP to verify your Email before submitting your inquiry.",
+      "sent": "Your message has been sent!",
+      "sentDescription": "Thank you for contacting NativeLab AI. Our team will review your inquiry and get back to you.",
+      "testSaved": "Test inquiry saved",
+      "testDescription": "Your Email was verified and your inquiry was saved locally. TEST MODE does not send email notifications to our team.",
+      "pending": "Inquiry saved · notification pending",
+      "pendingDescription": "Your verified inquiry was saved, but the company email notification has not been confirmed. Retry safely below.",
+      "retry": "Retry notification",
+      "submitting": "Submitting your inquiry…",
+      "policy": "We use your contact details to verify your Email and handle your inquiry. Contact records are retained for 30 days. Anonymous chat history expires after 24 hours. Do not share sensitive information. TEST MODE and Mock AI remain local; no email or AI provider is contacted. In live mode, chat messages and recent conversation history are sent to the configured AI provider; contact Email and inquiries are sent through the configured email provider.",
+      "verifyButton": "Verify and submit inquiry",
+      "progress": "Contact request steps",
+      "invalidInquiry": "Enter your inquiry (1–4,000 characters) and keep the subject under 160 characters.",
+      "status": "AI assistant · Chat or contact our team",
+      "consent": "I consent to using my name, Email and inquiry to verify my Email and respond to my request, according to the privacy notice."
+    }
+  },
+  "Legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "sections": [
+        [
+          "Information we collect",
+          "If you use the AI assistant, we request your first name, surname, Email address, and consent. We store your verified profile, chat messages, and session information to provide the service. Security controls also process request information to limit abuse."
+        ],
+        [
+          "How information is used",
+          "Your email is used for verification. Email delivery uses Resend, and AI responses use OpenAI. Chat text is sent to the AI provider to generate a response. Do not submit passwords, confidential company documents, or sensitive personal information. Provider privacy policies apply to their processing."
+        ],
+        [
+          "Retention and controls",
+          "Chat messages and inactive profiles are removed after 30 days when the service next performs cleanup. Authentication sessions expire after 7 days; verification codes expire after 10 minutes. You can reset your conversation, sign out, or delete your assistant profile and associated chats in the assistant. These actions do not control a provider’s independent retention."
+        ],
+        [
+          "Cookies and contact",
+          "The site uses cookies for language preferences and assistant authentication. For privacy questions or requests, email Info@nativelab.ai. This notice describes the website and assistant; any separate client engagement requires its own agreed data arrangements."
+        ]
+      ]
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "sections": [
+        [
+          "Using this website",
+          "This website provides information about NATIVE AI and a conversational assistant. Use it lawfully and do not attempt to bypass verification, overload the service, or access another person’s account."
+        ],
+        [
+          "AI-generated information",
+          "Assistant responses may be incomplete or incorrect. Review answers before relying on them. The assistant does not approve business decisions or execute actions on your behalf. Website examples are illustrative and are not live operational status."
+        ],
+        [
+          "Content and engagements",
+          "Respect the rights associated with website content and branding. Information on this website does not create a service agreement; project scope, fees, responsibilities, and delivery terms must be agreed separately."
+        ],
+        [
+          "Availability and questions",
+          "Features and availability may change. Do not submit confidential or sensitive information through the assistant. Contact Info@nativelab.ai for questions about website use or a proposed engagement."
+        ]
+      ]
+    }
+  },
+  "AssistantEmail": {
+    "subject": "Your NATIVE AI verification code",
+    "body": "Your NATIVE AI verification code is {code}. It expires in 10 minutes. Do not share it. If you did not request this, ignore this email."
+  },
+  "CapabilitiesExperience": {
+    "titleLead": "AI doanh nghiệp,",
+    "titleAccent": "cho hoạt động của bạn.",
+    "description": "Kết nối tri thức nội bộ, tự động hóa công việc giữa các nhóm và tích hợp AI với hệ thống hiện có.",
+    "primary": "Trao đổi về dự án",
+    "secondary": "Khám phá năng lực",
+    "diagramLabel": "Quy trình AI được kết nối",
+    "diagramNote": "Từ thông tin đến hành động đã được kiểm tra.",
+    "source": "Tri thức doanh nghiệp",
+    "sourceDetail": "Tài liệu · cơ sở dữ liệu · chính sách",
+    "core": "Điều phối AI",
+    "coreDetail": "Truy xuất · công cụ được phép · kiểm tra",
+    "action": "Quy trình kinh doanh",
+    "actionDetail": "Kết nối với ứng dụng của bạn",
+    "boundary": "Kiểm soát truy cập dữ liệu",
+    "review": "Phê duyệt của con người",
+    "diagramCaption": "Tổng quan kiến trúc",
+    "servicesIntro": "Sáu năng lực. Một cách tiếp cận kết nối.",
+    "servicesBody": "Bắt đầu từ công việc quan trọng. Kết hợp năng lực phù hợp với dữ liệu, công cụ và đội ngũ.",
+    "deliverable": "Ví dụ bàn giao",
+    "deliverables": [
+      "Tìm kiếm nội bộ kèm trích dẫn nguồn.",
+      "Quy trình kết nối công cụ với các điểm phê duyệt.",
+      "Prompt theo nhiệm vụ và chiến lược đánh giá.",
+      "Thông tin có cấu trúc để chuyên gia kiểm tra.",
+      "Quy trình AI kết nối với ứng dụng nội bộ.",
+      "Thiết kế triển khai có quyền truy cập và ranh giới dữ liệu rõ ràng."
+    ],
+    "deliveryIntro": "Từ xác định phạm vi đến vận hành.",
+    "deliveryBody": "Xác định quy trình, xây dựng phần lõi và chuẩn bị hệ thống cho công việc thực tế.",
+    "receives": "Bạn nhận được",
+    "outputs": [
+      "Quy trình, nguồn dữ liệu và tiêu chí thành công rõ ràng.",
+      "Nguyên mẫu hoạt động với quyền truy cập và bước kiểm tra.",
+      "Giám sát, nhật ký kiểm toán và mô hình vận hành."
+    ],
+    "ctaTitle": "Bắt đầu từ quy trình của bạn.",
+    "ctaBody": "Chia sẻ công việc tốn thời gian, nơi tri thức bị phân tán và các hệ thống cần kết nối.",
+    "technology": "Khám phá kiến trúc"
+  },
+  "ContactHero": {
+    "titleStart": "Bắt đầu",
+    "titleHighlight": "cuộc trao đổi đúng trọng tâm",
+    "titleEnd": "cùng NativeLab AI.",
+    "description": "Chia sẻ mục tiêu, thách thức hoặc ý tưởng của bạn. Đội ngũ chúng tôi sẵn sàng trao đổi về cách AI tạo ra giá trị thiết thực cho doanh nghiệp.",
+    "contactAction": "Liên hệ NativeLab AI"
   }
 }

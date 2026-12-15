@@ -4,16 +4,16 @@ import { motion, type Variants } from "framer-motion";
 import {
   Activity,
   ArrowRight,
-  BrainCircuit,
-  CheckCircle2,
   Cpu,
-  DatabaseZap,
+  ChartNoAxesCombined,
   Layers3,
   LockKeyhole,
   Network,
-  ScanSearch,
   ShieldCheck,
   Workflow,
+  SearchCheck,
+  Bot,
+  FileCheck,
 } from "lucide-react";
 
 import { MethodSection } from "@/components/method-section";
@@ -28,7 +28,7 @@ type HomeClientProps = {
   t: HomeCopy;
 };
 
-const capabilityIcons = [BrainCircuit, Workflow, DatabaseZap, ScanSearch] as const;
+const impactIcons = [Workflow, ShieldCheck, SearchCheck, Bot, FileCheck, ChartNoAxesCombined] as const;
 const sectorIcons = [Network, LockKeyhole, Layers3] as const;
 const principleIcons = [ShieldCheck, Cpu, Activity] as const;
 
@@ -60,7 +60,7 @@ export function HomeClient({ t }: HomeClientProps) {
         <HeroAtmosphere kind="home" />
         <div className="technical-grid absolute inset-0 -z-10 opacity-30" />
 
-        <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-col justify-end px-5 pb-8 pt-28 sm:px-8 lg:px-10">
+        <div className="home-hero-layout relative z-10 mx-auto flex w-full max-w-7xl flex-col justify-end px-5 pb-8 pt-28 sm:px-8 lg:px-10">
         <div className="hero-visual-space" aria-hidden="true" />
 
           <motion.div 
@@ -97,29 +97,16 @@ export function HomeClient({ t }: HomeClientProps) {
             initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
-            className="grid border border-border bg-background/72 backdrop-blur-md md:grid-cols-[0.95fr_repeat(3,1fr)]"
+            className="home-hero-information border border-border bg-background/72 backdrop-blur-md"
           >
-            <div className="border-b border-border p-5 md:border-b-0 md:border-r">
-              <p className="text-xs font-semibold uppercase text-muted-foreground">
-                {t.hero.panelLabel}
-              </p>
-              <p className="mt-2 flex items-center gap-2 text-sm font-semibold text-foreground">
-                <span className="h-2 w-2 rounded-full bg-primary animate-pulse" />
-                {t.hero.panelStatus}
-              </p>
-            </div>
-            {t.stats.map((stat) => (
+            {[{value: t.hero.panelLabel, label: t.hero.panelStatus}, ...t.stats].map((stat) => (
               <motion.div
                 whileHover={{ backgroundColor: "rgba(255,255,255,0.03)" }}
-                className="border-t border-border p-5 md:border-l md:border-t-0 transition-colors"
-                key={stat.label}
+                className="home-hero-information-card transition-colors"
+                key={stat.value}
               >
-                <p className="font-mono text-2xl font-semibold text-primary">
-                  {stat.value}
-                </p>
-                <p className="mt-2 text-sm leading-6 text-muted-foreground">
-                  {stat.label}
-                </p>
+                <h2 className="font-mono text-2xl font-semibold text-primary">{stat.value}</h2>
+                <p className="text-sm leading-6 text-muted-foreground">{stat.label}</p>
               </motion.div>
             ))}
           </motion.div>
@@ -170,54 +157,20 @@ export function HomeClient({ t }: HomeClientProps) {
         </motion.div>
       </section>
 
-      <section
-        className="border-b border-border bg-[linear-gradient(180deg,var(--background),var(--muted))]"
-        id="capabilities"
-      >
-        <motion.div 
-          initial={false}
-          whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          variants={staggerContainer}
-          className="mx-auto w-full max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-28"
-        >
-          <motion.div variants={fadeUp}>
-            <SectionHeader
-              kicker={t.features.kicker}
-              title={t.features.title}
-            />
-          </motion.div>
-
-          <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-            {t.features.items.map((feature, index) => {
-              const Icon = capabilityIcons[index % capabilityIcons.length];
-
-              return (
-                <motion.article
-                  variants={fadeUp}
-                  className="group flex min-h-72 flex-col rounded-md border border-border bg-card p-6 transition-all hover:border-primary/60 hover:shadow-lg hover:shadow-primary/5"
-                  key={feature.title}
-                >
-                  <div className="flex h-11 w-11 items-center justify-center rounded-md border border-border bg-secondary text-primary transition-colors group-hover:border-primary/60 group-hover:bg-primary/10">
-                    <Icon aria-hidden="true" className="h-5 w-5" />
-                  </div>
-                  <h3 className="mt-8 text-xl font-semibold text-foreground">
-                    {feature.title}
-                  </h3>
-                  <p className="mt-4 text-sm leading-7 text-muted-foreground">
-                    {feature.description}
-                  </p>
-                  <div className="mt-auto pt-7">
-                    <CheckCircle2
-                      aria-hidden="true"
-                      className="h-5 w-5 text-primary/80 transition-transform group-hover:scale-110"
-                    />
-                  </div>
-                </motion.article>
-              );
+      <section id="why-native-ai" className="border-b border-border bg-muted">
+        <div className="mx-auto w-full max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-28">
+          <SectionHeader kicker={t.impact.kicker} title={t.impact.title} body={t.impact.body}/>
+          <div className="home-capabilities-grid mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {t.impact.items.map((item,index)=>{
+              const Icon=impactIcons[index];
+              return <article key={item.title} className="home-capability-card impact-card group flex flex-col items-center rounded-md border border-border bg-card p-6 text-center">
+                <div className="home-capability-icon flex shrink-0 items-center justify-center text-primary"><Icon aria-hidden="true" className="h-10 w-10"/></div>
+                <h3 className="mt-6 text-xl font-semibold text-foreground">{item.title}</h3>
+                <p className="mt-4 text-sm leading-7 text-muted-foreground">{item.description}</p>
+              </article>;
             })}
           </div>
-        </motion.div>
+        </div>
       </section>
 
       <section className="border-b border-border bg-background" id="sectors">
@@ -258,52 +211,6 @@ export function HomeClient({ t }: HomeClientProps) {
               );
             })}
           </motion.div>
-        </motion.div>
-      </section>
-
-      <section className="border-b border-border bg-muted">
-        <motion.div 
-          initial={false}
-          whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          variants={staggerContainer}
-          className="mx-auto w-full max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-28"
-        >
-          <motion.div variants={fadeUp} className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-            <SectionHeader
-              kicker={t.selectedWork.kicker}
-              title={t.selectedWork.title}
-            />
-            <Link
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-border px-5 text-sm font-semibold text-foreground transition-all hover:border-primary hover:text-primary hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-              href="/case-studies"
-            >
-              {t.selectedWork.ctaLabel}
-              <ArrowRight aria-hidden="true" className="h-4 w-4" />
-            </Link>
-          </motion.div>
-          <div className="mt-12 grid gap-4 lg:grid-cols-3">
-            {t.selectedWork.items.map((item) => (
-              <motion.article
-                variants={fadeUp}
-                className="rounded-md border border-border bg-background p-6 transition-all hover:border-primary/50 hover:shadow-md"
-                key={item.title}
-              >
-                <p className="font-mono text-xs font-semibold uppercase text-primary">
-                  {item.sector}
-                </p>
-                <h3 className="mt-5 text-xl font-semibold text-foreground">
-                  {item.title}
-                </h3>
-                <p className="mt-4 text-sm leading-7 text-muted-foreground">
-                  {item.description}
-                </p>
-                <p className="mt-6 border-t border-border pt-5 text-sm font-semibold leading-6 text-foreground">
-                  {item.outcome}
-                </p>
-              </motion.article>
-            ))}
-          </div>
         </motion.div>
       </section>
 

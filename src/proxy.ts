@@ -57,7 +57,14 @@ export function proxy(request: NextRequest) {
     );
   }
 
-  return handleI18nRouting(request);
+  // next-intl rewrites clean default-locale URLs to /en/... internally. In
+  // Next.js 16 dev routing that rewrite can re-enter Proxy; without the same
+  // guard used for Home, /en/... is redirected back to the original clean URL.
+  // Pass the marker into next-intl so its request-header overrides carry it
+  // through rewrites while preserving its locale header and cookie behavior.
+  const headers = new Headers(request.headers);
+  headers.set(internalLocaleRewriteHeader, "1");
+  return handleI18nRouting(new NextRequest(request, { headers }));
 }
 
 export const config = {

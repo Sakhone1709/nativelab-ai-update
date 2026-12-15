@@ -6,6 +6,7 @@ import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { useTransition } from "react";
 import { Locale, locales } from "@/i18n/routing";
 import { LocaleFlag } from "@/components/locale-flag";
+import {trackAnalytics} from '@/lib/analytics';
 
 const localeLabels: Record<Locale, string> = {
   en: "EN",
@@ -51,6 +52,7 @@ export function LanguageSwitcher() {
               locale={targetLocale}
               onClick={(event) => {
                 event.preventDefault();
+                if(!isActive)trackAnalytics('language_change',{language:targetLocale});
                 event.currentTarget.closest("details")?.removeAttribute("open");
                 startTransition(() => router.replace(`${pathname}${window.location.search}${window.location.hash}`, { locale: targetLocale, scroll: false }));
               }}

@@ -1,0 +1,20 @@
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+import ts from 'typescript';
+import assert from 'node:assert/strict';
+const source=readFileSync('src/lib/analytics.ts','utf8');
+const exports={},calls=[];let consent='denied';
+const location={pathname:'/lo/company',origin:'https://nativelab.ai',search:'?email=private@example.com',hash:'#otp=123456'};
+const sandbox={exports,location,window:{gtag:(...args)=>calls.push(args)},localStorage:{getItem:()=>consent}};
+vm.runInNewContext(ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText,sandbox);
+exports.trackAnalytics('chat_open');assert.equal(calls.length,0);
+consent='granted';exports.trackAnalytics('contact_type_select',{contact_type:'new_ai_project',email:'private@example.com',message:'secret'});
+assert.equal(calls.length,1);assert.equal(calls[0][2].language,'lo');assert.equal(calls[0][2].page_location,'https://nativelab.ai/lo/company');assert.equal(calls[0][2].contact_type,'new_ai_project');
+assert(!JSON.stringify(calls).match(/private|secret|123456|\?/));
+exports.trackAnalytics('unapproved_event');assert.equal(calls.length,1);
+for(const locale of ['','/lo','/th'])for(const page of ['','/company','/capabilities','/technology','/case-studies','/article','/article/enterprise-ai-agents','/contact']){location.pathname=(locale+page)||'/';assert(exports.analyticsContext());}
+location.pathname='/article/private@example.com';assert.equal(exports.analyticsContext(),null);
+location.pathname='/api/assistant-flow/verify';exports.trackAnalytics('chat_open');assert.equal(calls.length,1);
+location.pathname='/';consent='denied';exports.trackAnalytics('chat_start');assert.equal(calls.length,1);
+const component=readFileSync('src/components/google-analytics.tsx','utf8');assert(component.includes('send_page_view:false'));assert(component.includes('consent&&enabled&&<Script'));assert(component.includes("document.addEventListener('click',click);return()=>document.removeEventListener('click',click)"));
+console.log('PASS: consent gating, withdrawal, fixed-event/parameter allowlist, query/PII exclusion, 24 localized routes, private-path rejection, manual view configuration.');

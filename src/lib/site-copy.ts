@@ -1,7 +1,6 @@
 import { getTranslations } from "next-intl/server";
 
 import type { Locale } from "@/i18n/routing";
-import { getProfilePageContent, type ProfileCaseStudy } from "@/lib/profile-pages";
 
 export type Stat = {
   value: string;
@@ -32,7 +31,7 @@ export type ProcessStep = {
 export type SocialLink = {
   label: string;
   href: string;
-  icon: "linkedin" | "x" | "github" | "website";
+  icon: "facebook" | "tiktok" | "youtube" | "github";
 };
 
 export type NavCopy = {
@@ -42,6 +41,7 @@ export type NavCopy = {
   capabilities: string;
   technology: string;
   caseStudies: string;
+  article: string;
   sectors: string;
   method: string;
   contact: string;
@@ -94,11 +94,11 @@ export type HomeCopy = SharedCopy & {
     body: string;
     items: Principle[];
   };
-  selectedWork: {
+  impact: {
     kicker: string;
     title: string;
-    ctaLabel: string;
-    items: ProfileCaseStudy[];
+    body: string;
+    items: Feature[];
   };
   useCases: {
     kicker: string;
@@ -124,6 +124,7 @@ export async function getSharedCopy(locale: Locale): Promise<SharedCopy> {
       capabilities: t("nav.capabilities"),
       technology: t("nav.technology"),
       caseStudies: t("nav.caseStudies"),
+      article: t("nav.article"),
       sectors: t("nav.sectors"),
       method: t("nav.method"),
       contact: t("nav.contact"),
@@ -140,7 +141,12 @@ export async function getSharedCopy(locale: Locale): Promise<SharedCopy> {
       address: t("footer.address"),
       addressHref: t("footer.addressHref"),
       socialTitle: t("footer.socialTitle"),
-      socials: t.raw("footer.socials") as SocialLink[],
+      socials: [
+        {label: "Facebook", icon: "facebook", href: socialUrl(process.env.NEXT_PUBLIC_SOCIAL_FACEBOOK_URL ?? "https://www.facebook.com/profile.php?id=61592729705691")},
+        {label: "TikTok", icon: "tiktok", href: socialUrl(process.env.NEXT_PUBLIC_SOCIAL_TIKTOK_URL ?? "https://www.tiktok.com/@native.ai3")},
+        {label: "YouTube", icon: "youtube", href: socialUrl(process.env.NEXT_PUBLIC_SOCIAL_YOUTUBE_URL)},
+        {label: "GitHub", icon: "github", href: socialUrl(process.env.NEXT_PUBLIC_SOCIAL_GITHUB_URL)},
+      ],
     },
   };
 }
@@ -148,7 +154,6 @@ export async function getSharedCopy(locale: Locale): Promise<SharedCopy> {
 export async function getHomeCopy(locale: Locale): Promise<HomeCopy> {
   const t = await getTranslations({ locale, namespace: "Home" });
   const shared = await getSharedCopy(locale);
-  const caseStudies = getProfilePageContent(locale, "case-studies");
 
   return {
     ...shared,
@@ -178,11 +183,11 @@ export async function getHomeCopy(locale: Locale): Promise<HomeCopy> {
       body: t("why.body"),
       items: t.raw("why.items") as Principle[],
     },
-    selectedWork: {
-      kicker: caseStudies.kicker,
-      title: caseStudies.proofTitle,
-      ctaLabel: shared.nav.caseStudies,
-      items: caseStudies.proof,
+    impact: {
+      kicker: t("impact.kicker"),
+      title: t("impact.title"),
+      body: t("impact.body"),
+      items: t.raw("impact.items") as Feature[],
     },
     useCases: {
       kicker: t("useCases.kicker"),
@@ -196,4 +201,8 @@ export async function getHomeCopy(locale: Locale): Promise<HomeCopy> {
       items: t.raw("process.items") as ProcessStep[],
     },
   };
+}
+
+function socialUrl(value?: string): string {
+  try { const url = new URL(value || ""); return url.protocol === "https:" ? url.href : ""; } catch { return ""; }
 }

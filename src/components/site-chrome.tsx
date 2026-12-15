@@ -1,323 +1,291 @@
 "use client";
 
+
+
 import { useEffect, useRef } from "react";
+
 import { useTranslations } from "next-intl";
+
 import { Menu } from "lucide-react";
+
 import { usePathname } from "@/i18n/navigation";
+
 import {
-  GitBranch,
-  Globe2,
+
   Mail,
+
   MapPin,
+
   Phone,
+
   X,
+
 } from "lucide-react";
 
+
+
 import { LanguageSwitcher } from "@/components/language-switcher";
+
 import { BrandHeading } from "@/components/brand-heading";
+
 import { Link } from "@/i18n/navigation";
+
 import type { FooterCopy, NavCopy, SocialLink } from "@/lib/site-copy";
 
-export function BrandMark({
-  className = "h-9 w-9",
-  uid = "bm",
-}: {
-  className?: string;
-  uid?: string;
-}) {
-  const tile = `${uid}-tile`;
-  const ink = `${uid}-ink`;
-  const glow = `${uid}-glow`;
 
-  return (
-    <svg
-      aria-hidden="true"
-      className={className}
-      fill="none"
-      viewBox="0 0 64 64"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      <defs>
-        <linearGradient
-          gradientUnits="userSpaceOnUse"
-          id={tile}
-          x1="8"
-          x2="56"
-          y1="6"
-          y2="58"
-        >
-          <stop offset="0" stopColor="#075037" />
-          <stop offset="1" stopColor="#03231a" />
-        </linearGradient>
-        <linearGradient
-          gradientUnits="userSpaceOnUse"
-          id={ink}
-          x1="32"
-          x2="32"
-          y1="16"
-          y2="48"
-        >
-          <stop offset="0" stopColor="#76b900" />
-          <stop offset="1" stopColor="#76b900" />
-        </linearGradient>
-        <filter height="180%" id={glow} width="180%" x="-40%" y="-40%">
-          <feGaussianBlur result="b" stdDeviation="1.4" />
-          <feMerge>
-            <feMergeNode in="b" />
-            <feMergeNode in="SourceGraphic" />
-          </feMerge>
-        </filter>
-      </defs>
 
-      <rect fill={`url(#${tile})`} height="58" rx="15" width="58" x="3" y="3" />
-      <rect
-        fill="none"
-        height="56.5"
-        rx="14.25"
-        stroke="#76b900"
-        strokeOpacity="0.55"
-        strokeWidth="1.5"
-        width="56.5"
-        x="3.75"
-        y="3.75"
-      />
+export function BrandMark({className="h-9 w-9",uid="bm"}:{className?:string;uid?:string}) {
 
-      <g fill={`url(#${ink})`} filter={`url(#${glow})`}>
-        <rect height="30" rx="2" width="8" x="18" y="17" />
-        <rect height="30" rx="2" width="8" x="38" y="17" />
-        <path d="M18 17 L26 17 L46 47 L38 47 Z" />
-      </g>
+  return <svg aria-hidden="true" className={className} data-brand-id={uid} viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><image href="/brand/native-ai-symbol.svg" width="100" height="100"/></svg>;
 
-      {/* signal flowing along the N */}
-      <path
-        className="logo-flow"
-        d="M22 47 L22 17 L42 47 L42 17"
-        fill="none"
-        filter={`url(#${glow})`}
-        pathLength={100}
-        stroke="#c4fce9"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        strokeWidth="3"
-      />
-
-      {/* AI node: steady core + outward ping */}
-      <circle className="logo-ping" cx="42" cy="17.5" fill="#76b900" r="7.5" />
-      <circle className="logo-core" cx="42" cy="17.5" fill="#76b900" r="4.4" />
-      <circle cx="42" cy="17.5" fill="#03231a" r="1.6" />
-    </svg>
-  );
 }
 
-export function Wordmark({ className = "" }: { className?: string }) {
-  return (
-    <span
-      className={`font-heading font-semibold tracking-tight text-foreground ${className}`}
-    >
-      NativeLab<span className="text-primary">&nbsp;AI</span>
-    </span>
-  );
+
+
+export function Wordmark({className=""}:{className?:string}) {
+
+  return <span className={className}><img src="/brand/native-ai-wordmark.svg" alt="NATIVE AI" width="128" height="18" className="native-ai-wordmark"/></span>;
+
 }
+
+
 
 function SocialIcon({ icon }: { icon: SocialLink["icon"] }) {
-  if (icon === "x") {
-    return <X aria-hidden="true" className="h-4 w-4" />;
-  }
+  if (icon === "github") return <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="#f0f6fc"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23A11.5 11.5 0 0 1 12 6.1c1.02 0 2.04.14 3 .4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.93.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>;
 
-  if (icon === "github") {
-    return <GitBranch aria-hidden="true" className="h-4 w-4" />;
-  }
 
-  if (icon === "website") {
-    return <Globe2 aria-hidden="true" className="h-4 w-4" />;
-  }
+  return <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24">
 
-  return (
-    <span aria-hidden="true" className="font-mono text-xs font-bold leading-none">
-      in
-    </span>
-  );
+    {icon === "facebook" ? <><circle cx="12" cy="12" r="11" fill="#1877F2"/><path fill="white" d="M13.7 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5H17V4.9c-.3 0-1.4-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V11H7.5v3h2.8v8z"/></> : icon === "youtube" ? <><path fill="#FF0000" d="M23 7s-.2-1.7-.9-2.4c-.9-.9-1.9-.9-2.4-1C16.4 3.4 12 3.4 12 3.4s-4.4 0-7.7.2c-.5.1-1.5.1-2.4 1C1.2 5.3 1 7 1 7s-.2 2-.2 4v2c0 2 .2 4 .2 4s.2 1.7.9 2.4c.9.9 2.1.9 2.7 1 2 .2 7.4.2 7.4.2s4.4 0 7.7-.2c.5-.1 1.5-.1 2.4-1 .7-.7.9-2.4.9-2.4s.2-2 .2-4v-2c0-2-.2-4-.2-4z"/><path fill="white" d="m9.5 8 6.5 4-6.5 4z"/></> : <><path fill="#25F4EE" d="M15 2h3c.3 2.5 1.6 4 4 4.4v3c-1.6 0-3-.5-4-1.3v8.1a6.2 6.2 0 1 1-6.7-6.2v3.2a3 3 0 1 0 3.7 3z"/><path fill="#FE2C55" transform="translate(-1 1)" d="M15 2h3c.3 2.5 1.6 4 4 4.4v3c-1.6 0-3-.5-4-1.3v8.1a6.2 6.2 0 1 1-6.7-6.2v3.2a3 3 0 1 0 3.7 3z"/><path fill="white" d="M14.5 2.5H17c.3 2.5 1.6 4 4 4.4v2c-1.6 0-3-.5-4-1.3v8.6a5.7 5.7 0 1 1-6.7-5.6v2.6a3 3 0 1 0 4.2 2.8z"/></>}
+
+  </svg>;
+
 }
+
+
 
 export function SectionHeader({
+
   kicker,
+
   title,
+
   body,
+
 }: {
+
   kicker: string;
+
   title: string;
+
   body?: string;
+
 }) {
+
   return (
+
     <div className="max-w-3xl">
+
       <p className="overline text-primary">{kicker}</p>
+
       <h2 className="mt-4 text-3xl font-semibold text-foreground sm:text-4xl">
+
         <BrandHeading text={title} />
+
       </h2>
+
       {body ? (
+
         <p className="mt-5 max-w-2xl text-base leading-8 text-muted-foreground sm:text-lg">
+
           {body}
+
         </p>
+
       ) : null}
+
     </div>
+
   );
+
 }
+
+
 
 export function SiteHeader({ nav }: { nav: NavCopy }) {
+
   const pathname = usePathname();
+
   const t = useTranslations("Navigation");
+
   const dialog = useRef<HTMLDialogElement>(null);
+
   const trigger = useRef<HTMLButtonElement>(null);
+
   const close = () => { dialog.current?.close(); trigger.current?.focus(); };
+
   useEffect(() => {
+
     const element = dialog.current;
+
     if (!element) return;
+
     const restore = () => { document.body.style.overflow = ""; };
+
     element.addEventListener("close", restore);
+
     return () => { restore(); element.removeEventListener("close", restore); };
+
   }, []);
+
   const navLinks = [
+
     { href: "/", label: nav.home },
+
     { href: "/company", label: nav.company },
+
     { href: "/capabilities", label: nav.capabilities },
+
     { href: "/technology", label: nav.technology },
+
     { href: "/case-studies", label: nav.caseStudies },
+    { href: "/article", label: nav.article },
+
   ] as const;
 
+
+
   return (
+
     <header className="fixed inset-x-0 top-0 z-40 border-b border-border/80 bg-background/82 backdrop-blur-md">
+
       <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
+
         <Link
+
           className="group flex items-center gap-2.5 rounded-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+
           href="/"
+
         >
+
           <BrandMark
+
             className="h-9 w-9 transition-transform duration-200 group-hover:scale-105"
+
             uid="hdr"
+
           />
+
           <Wordmark className="text-[15px]" />
+
         </Link>
+
         <nav
+
           aria-label={t("primary")}
+
           className="hidden items-center gap-6 lg:flex"
+
         >
+
           {navLinks.map((link) => (
+
             <Link
+
               className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
-              aria-current={pathname === link.href ? "page" : undefined}
+
+              aria-current={(pathname === link.href || (link.href === "/article" && pathname.startsWith("/article/"))) ? "page" : undefined}
+
               href={link.href}
+
               key={link.href}
+
             >
+
               {link.label}
+
             </Link>
+
           ))}
+
         </nav>
+
         <div className="flex items-center gap-3">
+
           <Link
+
             className="hidden min-h-11 items-center justify-center rounded-md border border-border px-4 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:inline-flex"
+
             href="/contact"
+
           >
+
             {nav.contact}
+
           </Link>
+
           <LanguageSwitcher />
+
           <button ref={trigger} type="button" className="menu-trigger lg:hidden" aria-label={t("openMenu")} aria-haspopup="dialog" onClick={() => { dialog.current?.showModal(); document.body.style.overflow = "hidden"; }}><Menu aria-hidden="true" size={21} /></button>
+
         </div>
+
       </div>
+
       <dialog ref={dialog} className="mobile-drawer" aria-label={t("primary")} onClick={(event) => { if (event.target === event.currentTarget) close(); }}>
+
         <div className="drawer-content">
+
           <div className="flex items-center justify-between"><Wordmark /><button type="button" autoFocus className="menu-trigger" aria-label={t("closeMenu")} onClick={close}><X aria-hidden="true" /></button></div>
-          <nav aria-label={t("primary")} className="mt-12 flex flex-col">{[...navLinks, { href: "/contact", label: nav.contact }].map(link => <Link key={link.href} href={link.href} aria-current={pathname === link.href ? "page" : undefined} onClick={close} className="drawer-link">{link.label}</Link>)}</nav>
+
+          <nav aria-label={t("primary")} className="mt-12 flex flex-col">{[...navLinks, { href: "/contact", label: nav.contact }].map(link => <Link key={link.href} href={link.href} aria-current={(pathname === link.href || (link.href === "/article" && pathname.startsWith("/article/"))) ? "page" : undefined} onClick={close} className="drawer-link">{link.label}</Link>)}</nav>
+
         </div>
+
       </dialog>
+
     </header>
+
   );
+
 }
+
+
 
 export function SiteFooter({ footer }: { footer: FooterCopy }) {
-  return (
-    <footer
-      className="border-t border-border bg-background px-5 py-12 sm:px-8 lg:px-10"
-      id="contact"
-    >
-      <div className="mx-auto grid w-full max-w-7xl gap-10 lg:grid-cols-[0.78fr_1.42fr_0.55fr]">
-        <div>
-          <div className="flex items-center gap-3">
-            <BrandMark className="h-9 w-9" uid="ftr" />
-            <div>
-              <Wordmark className="text-sm" />
-              <p className="mt-1 text-sm text-muted-foreground">
-                {footer.company}
-              </p>
-            </div>
-          </div>
-          <p className="mt-8 font-mono text-xs text-muted-foreground">
-            © {new Date().getFullYear()} NativeLab AI
-          </p>
-        </div>
 
-        <div>
-          <p className="overline text-primary">{footer.contactTitle}</p>
-          <div className="mt-5 grid gap-3 md:grid-cols-3">
-            <a
-              className="ai-card group rounded-md border border-border bg-card p-4 transition-colors hover:border-primary/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-              href={`mailto:${footer.email}`}
-            >
-              <Mail aria-hidden="true" className="h-5 w-5 text-primary" />
-              <p className="mt-4 text-xs font-semibold uppercase text-muted-foreground">
-                {footer.emailLabel}
-              </p>
-              <p className="mt-2 break-words text-sm font-semibold text-foreground group-hover:text-primary">
-                {footer.email}
-              </p>
-            </a>
-            <a
-              className="ai-card group rounded-md border border-border bg-card p-4 transition-colors hover:border-primary/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-              href={footer.phoneHref}
-            >
-              <Phone aria-hidden="true" className="h-5 w-5 text-primary" />
-              <p className="mt-4 text-xs font-semibold uppercase text-muted-foreground">
-                {footer.phoneLabel}
-              </p>
-              <p className="mt-2 text-sm font-semibold text-foreground group-hover:text-primary">
-                {footer.phone}
-              </p>
-            </a>
-            <a
-              className="ai-card group rounded-md border border-border bg-card p-4 transition-colors hover:border-primary/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-              href={footer.addressHref}
-              rel="noreferrer"
-              target="_blank"
-            >
-              <MapPin aria-hidden="true" className="h-5 w-5 text-primary" />
-              <p className="mt-4 text-xs font-semibold uppercase text-muted-foreground">
-                {footer.addressLabel}
-              </p>
-              <p className="mt-2 text-sm font-semibold leading-6 text-foreground group-hover:text-primary">
-                {footer.address}
-              </p>
-            </a>
-          </div>
-        </div>
+  const nav = useTranslations("Home.nav");
 
-        <div>
-          <p className="overline text-primary">{footer.socialTitle}</p>
-          <div className="mt-5 flex flex-wrap gap-3">
-            {footer.socials.map((social) => (
-              <a
-                aria-label={social.label}
-                className="inline-flex h-12 w-12 items-center justify-center rounded-md border border-border bg-card text-foreground transition-colors hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-                href={social.href}
-                key={social.label}
-                rel="noreferrer"
-                target="_blank"
-                title={social.label}
-              >
-                <SocialIcon icon={social.icon} />
-              </a>
-            ))}
-          </div>
-        </div>
-      </div>
-    </footer>
-  );
+  const t = useTranslations("Footer");
+
+  const links = [["/", "home"], ["/company", "company"], ["/capabilities", "capabilities"], ["/technology", "technology"], ["/case-studies", "caseStudies"]] as const;
+
+  return <footer className="site-footer border-t border-border bg-background" id="contact">
+
+    <div className="footer-columns mx-auto w-full max-w-7xl">
+
+      <div><Link href="/" className="footer-brand inline-flex items-center gap-3" aria-label="NATIVE AI"><BrandMark className="h-12 w-12" uid="ftr"/><Wordmark/></Link><p className="mt-5 max-w-64 text-sm leading-7 text-muted-foreground">{footer.company}</p></div>
+
+      <div><h2 className="footer-title">{t("navigation")}</h2><nav aria-label={t("navigation")} className="mt-5 flex flex-col items-start gap-3">{links.map(([href,key])=><Link key={href} href={href} className="footer-link">{nav(key)}</Link>)}</nav></div>
+
+      <div><h2 className="footer-title">{footer.contactTitle}</h2><div className="mt-5 flex flex-col gap-5">
+
+        <a className="footer-contact footer-link" href={`mailto:${footer.email}`}><Mail aria-hidden="true"/><span><span className="footer-label">{footer.emailLabel}</span>{footer.email}</span></a>
+
+        <a className="footer-contact footer-link" href={footer.phoneHref}><Phone aria-hidden="true"/><span><span className="footer-label">{footer.phoneLabel}</span>{footer.phone}</span></a>
+
+        <a className="footer-contact footer-link" href={footer.addressHref} target="_blank" rel="noopener noreferrer"><MapPin aria-hidden="true"/><span><span className="footer-label">{footer.addressLabel}</span>{footer.address}</span></a>
+
+      </div></div>
+
+      <div><h2 className="footer-title">{footer.socialTitle}</h2><div className="mt-5 flex gap-3">{footer.socials.map(social=>social.href ? <a className="footer-social" key={social.icon} aria-label={social.label} href={social.href} target="_blank" rel="noopener noreferrer"><SocialIcon icon={social.icon}/></a> : <span className="footer-social" key={social.icon} role="img" aria-label={`${social.label} — ${t("unavailable")}`} title={`${social.label} — ${t("unavailable")}`}><SocialIcon icon={social.icon}/></span>)}</div>{footer.socials.some(s=>!s.href)&&<p className="mt-4 text-xs leading-6 text-muted-foreground">{footer.socials.filter(s=>!s.href).map(s=>s.label).join(", ")} — {t("unavailable")}</p>}</div>
+
+    </div>
+
+    <div className="border-t border-border"><div className="footer-bottom mx-auto flex w-full max-w-7xl flex-col gap-5 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between"><p>© {new Date().getFullYear()} NATIVE AI. {t("rights")}</p><div className="flex flex-wrap gap-6"><Link className="footer-link" href="/privacy-policy">{t("privacy")}</Link><Link className="footer-link" href="/terms-of-service">{t("terms")}</Link></div></div></div>
+
+  </footer>;
+
 }
+

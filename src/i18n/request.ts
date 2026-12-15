@@ -1,6 +1,8 @@
 import { getRequestConfig } from "next-intl/server";
 
 import { isLocale, routing } from "./routing";
+import english from "../../messages/en.json";
+import { mergeCatalog } from "./catalog";
 
 export default getRequestConfig(async ({ requestLocale }) => {
   const requestedLocale = await requestLocale;
@@ -10,6 +12,6 @@ export default getRequestConfig(async ({ requestLocale }) => {
 
   return {
     locale,
-    messages: (await import(`../../messages/${locale}.json`)).default,
+    messages: mergeCatalog(english, (await import(`../../messages/${locale}.json`)).default),
   };
 });

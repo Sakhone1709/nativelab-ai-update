@@ -33,7 +33,8 @@ export function IntelligenceScene({ kind = "home" }: { kind?: SceneKind }) {
     let pointerX = 0, pointerY = 0, rotationX = 0, rotationY = 0;
     let presence = 0, targetPresence = 0;
     const neural = kind === "home" || kind === "contact";
-    const homeRenderer = kind === "home" ? createHomeNeuralRenderer(JSON.parse(sceneCopyJson), getComputedStyle(container).fontFamily) : kind === "company" ? createCompanyRenderer() : kind === "contact" || kind === "technology" ? createAmbientNetworkRenderer(kind) : kind === "case-studies" ? createCaseRenderer() : kind === "capabilities" ? createSystemsRenderer(kind) : null;
+    const brandLogo = kind === "home" ? new Image() : undefined;
+    const homeRenderer = kind === "home" ? createHomeNeuralRenderer(JSON.parse(sceneCopyJson), getComputedStyle(container).fontFamily, brandLogo) : kind === "company" ? createCompanyRenderer() : kind === "contact" || kind === "technology" ? createAmbientNetworkRenderer(kind) : kind === "case-studies" ? createCaseRenderer() : kind === "capabilities" ? createSystemsRenderer(kind) : null;
     const region = container.closest("section") ?? container;
     const copy = region.querySelector<HTMLElement>(".hero-copy, .profile-hero > .mx-auto > div:first-child");
     let mobile = false, centerX = 0, centerY = 0;
@@ -193,6 +194,7 @@ export function IntelligenceScene({ kind = "home" }: { kind?: SceneKind }) {
         }
       }
     };
+    if(brandLogo) { brandLogo.onload=()=>render(); brandLogo.src="/brand/native-ai-symbol.svg"; }
     const tick = (now: number) => {
       frame = 0;
       if (!visible || document.hidden) return;
@@ -230,6 +232,7 @@ export function IntelligenceScene({ kind = "home" }: { kind?: SceneKind }) {
     restart();
     return () => {
       homeRenderer?.dispose();
+      if(brandLogo) brandLogo.onload=null;
       cancelAnimationFrame(frame); resize.disconnect(); observer.disconnect();
       region.removeEventListener("pointermove", pointer as EventListener); region.removeEventListener("pointerleave", leave);
       document.removeEventListener("visibilitychange", restart); reduced.removeEventListener("change", restart);

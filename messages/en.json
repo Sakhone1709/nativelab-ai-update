@@ -19,7 +19,8 @@
       "caseStudies": "Case Studies",
       "sectors": "Sectors",
       "method": "Method",
-      "contact": "Contact"
+      "contact": "Contact",
+      "article": "Articles"
     },
     "hero": {
       "kicker": "AI systems studio",
@@ -27,7 +28,7 @@
       "subtitle": "We design and deploy private AI systems for teams that need automation, search, and decision support inside real operations.",
       "primaryCta": "See capabilities",
       "secondaryCta": "Company profile",
-      "panelLabel": "Current operating mode",
+      "panelLabel": "Operating Mode",
       "panelStatus": "Designing production AI systems"
     },
     "stats": [
@@ -36,8 +37,8 @@
         "label": "Deployment patterns for sensitive company data"
       },
       {
-        "value": "4-8 wks",
-        "label": "Typical prototype window before production planning"
+        "value": "AI Development Applications",
+        "label": "Proposed examples: Python · PyTorch · LangChain · OpenAI API"
       },
       {
         "value": "Eval-first",
@@ -54,20 +55,28 @@
       "title": "AI infrastructure for real workflows",
       "items": [
         {
-          "title": "Enterprise knowledge engines",
-          "description": "Private RAG systems that connect policies, documents, tickets, databases, and team knowledge with citation-aware answers."
+          "title": "Enterprise Knowledge Engines",
+          "description": "Private RAG systems that connect company documents, databases, policies, and internal knowledge with citation-aware answers."
         },
         {
-          "title": "Agentic operations",
-          "description": "AI agents that plan, call tools, prepare work, and hand off to people at the right approval point."
+          "title": "Agentic Operations",
+          "description": "AI agents that automate workflows, connect tools, and assist teams with operational tasks and approvals."
         },
         {
-          "title": "Model customization",
-          "description": "Domain adaptation, prompt systems, fine-tuning strategy, and evaluation datasets for specialized teams."
+          "title": "Model Customization",
+          "description": "Domain adaptation, prompt engineering, fine-tuning strategies, and evaluation for specialized AI systems."
         },
         {
-          "title": "Multimodal intelligence",
-          "description": "Vision, document, audio, and workflow systems for companies with complex operational data."
+          "title": "Multimodal Intelligence",
+          "description": "AI systems that process documents, images, audio, and complex operational data."
+        },
+        {
+          "title": "Private AI Deployment",
+          "description": "Secure AI deployment architectures for VPC, on-premises infrastructure, and sensitive enterprise data."
+        },
+        {
+          "title": "AI Analytics & Decision Support",
+          "description": "AI-powered data analysis, intelligent reporting, business insights, and decision-support workflows."
         }
       ]
     },
@@ -109,7 +118,7 @@
       ]
     },
     "process": {
-      "kicker": "Method",
+      "kicker": "OUR PROCESS",
       "title": "From signal to production",
       "items": [
         {
@@ -136,37 +145,60 @@
       "body": "A clear, repeatable process to turn real business signals into reliable AI systems — from analysis to production, with governance built in."
     },
     "footer": {
-      "company": "High-tech AI systems company.",
+      "company": "An AI-native engineering company, building AI into the core of business systems and workflows.",
       "contactTitle": "Contact",
       "emailLabel": "Email",
-      "email": "studio@nativelab.ai",
+      "email": "Info@nativelab.ai",
       "phoneLabel": "Phone",
-      "phone": "+66 2 026 0198",
-      "phoneHref": "tel:+6620260198",
+      "phone": "+856 20 9966 1969",
+      "phoneHref": "tel:+8562099661969",
       "addressLabel": "Address",
       "address": "Bangkok AI Systems Studio, Pathum Wan, Bangkok 10330",
       "addressHref": "https://maps.google.com/?q=Pathum%20Wan%20Bangkok%2010330",
       "socialTitle": "Social",
       "socials": [
         {
-          "label": "LinkedIn",
-          "href": "https://www.linkedin.com/company/nativelab-ai",
-          "icon": "linkedin"
+          "label": "Facebook",
+          "icon": "facebook"
         },
         {
-          "label": "X",
-          "href": "https://x.com/nativelabai",
-          "icon": "x"
+          "label": "TikTok",
+          "icon": "tiktok"
         },
         {
-          "label": "GitHub",
-          "href": "https://github.com/nativelab-ai",
-          "icon": "github"
+          "label": "YouTube",
+          "icon": "youtube"
+        }
+      ]
+    },
+    "impact": {
+      "kicker": "WHY NATIVE AI",
+      "title": "Built for real business impact",
+      "body": "Discover how NATIVE AI combines practical engineering, secure infrastructure, intelligent automation, and measurable evaluation to deliver business-focused AI systems.",
+      "items": [
+        {
+          "title": "Workflow-First AI",
+          "description": "AI solutions designed around real business workflows, operational needs, and measurable objectives."
         },
         {
-          "label": "Website",
-          "href": "https://nativelab.ai",
-          "icon": "website"
+          "title": "Secure by Design",
+          "description": "Private AI architectures with controlled data access, security boundaries, and human oversight."
+        },
+        {
+          "title": "Trusted Knowledge",
+          "description": "Enterprise knowledge systems that connect company information and provide source-aware, verifiable answers."
+        },
+        {
+          "title": "Intelligent Automation",
+          "description": "AI agents that help teams prepare work, streamline repetitive processes, and support operational decisions."
+        },
+        {
+          "title": "Document Intelligence",
+          "description": "Intelligent document processing, structured information extraction, and expert-assisted review workflows."
+        },
+        {
+          "title": "Measurable Outcomes",
+          "description": "Evaluation-driven AI development with quality monitoring, feedback loops, and continuous improvement."
         }
       ]
     }
@@ -195,21 +227,36 @@
       "cards": [
         {
           "eyebrow": "Mission",
-          "title": "Make AI operationally useful",
-          "description": "We build around the work people already do: searching knowledge, preparing decisions, reviewing exceptions, and moving tasks through secure workflows."
+          "title": "Make AI useful in everyday operations",
+          "description": "We build AI systems around real business workflows so teams can find trusted knowledge, automate tasks, and make informed decisions."
         },
         {
-          "eyebrow": "Studio model",
+          "eyebrow": "Vision",
+          "title": "Confident AI adoption for every organization",
+          "description": "We envision a future where organizations can adopt secure, reliable AI with confidence and use it as a dependable part of their business."
+        },
+        {
+          "eyebrow": "Team Model",
           "title": "Small expert team, close to the workflow",
-          "description": "Strategy, product design, model engineering, and deployment planning happen together so the system feels native to the company using it."
+          "description": "Our focused team combines AI engineering, product design, and deployment planning to build systems tailored to business needs."
         },
         {
-          "eyebrow": "Standard",
-          "title": "No demo-only systems",
-          "description": "Every project is shaped around evaluation, data boundaries, escalation paths, monitoring, and ownership after launch."
+          "eyebrow": "Standards",
+          "title": "Beyond demonstration systems",
+          "description": "We prioritize security, reliability, evaluation, monitoring, and long-term operational readiness in AI development."
+        },
+        {
+          "eyebrow": "Core Values",
+          "title": "Responsible innovation",
+          "description": "We value transparency, collaboration, data privacy, accountability, and human-centered AI development."
+        },
+        {
+          "eyebrow": "Delivery Approach",
+          "title": "From concept to production",
+          "description": "Our development approach follows discovery, solution design, prototyping, evaluation, deployment, and continuous improvement."
         }
       ],
-      "rowsKicker": "Method",
+      "rowsKicker": "HOW WE WORK",
       "rowsTitle": "Company operating model",
       "rows": [
         {
@@ -228,27 +275,12 @@
           "description": "We define who owns prompts, datasets, approvals, monitoring, and improvement cycles once the system goes live."
         }
       ],
-      "proofKicker": "Proof",
-      "proofTitle": "Profile signals",
-      "proof": [
-        {
-          "sector": "Knowledge work",
-          "title": "Company memory as an AI system",
-          "description": "Connect policies, SOPs, tickets, documents, and operational data into a private knowledge layer.",
-          "outcome": "Faster internal search with traceable answers."
-        },
-        {
-          "sector": "Operations",
-          "title": "AI-assisted work preparation",
-          "description": "Agents prepare tasks, draft summaries, route exceptions, and keep people in control of final decisions.",
-          "outcome": "Lower manual handling without losing oversight."
-        }
-      ],
       "ctaKicker": "Next step",
       "ctaTitle": "Need the detailed capability map?",
       "ctaBody": "Review the AI systems we design, from knowledge engines to agent operations and evaluation pipelines.",
       "ctaHref": "/capabilities",
-      "ctaLabel": "View capabilities"
+      "ctaLabel": "View capabilities",
+      "cardsNote": "Proposed company profile copy — pending company approval."
     },
     "capabilities": {
       "slug": "capabilities",
@@ -273,26 +305,36 @@
       "cards": [
         {
           "eyebrow": "Knowledge",
-          "title": "Enterprise RAG systems",
-          "description": "Document ingestion, chunking strategy, embeddings, search quality, source citations, permissions, and feedback loops."
+          "title": "Enterprise RAG Systems",
+          "description": "Private enterprise knowledge retrieval, document indexing, semantic search, source citations, and access-aware answers."
         },
         {
           "eyebrow": "Automation",
-          "title": "Agentic workflow systems",
-          "description": "Agents reason over tasks, call approved tools, prepare work, and request human approval when risk increases."
+          "title": "Agentic Workflow Systems",
+          "description": "AI agents that coordinate tasks, call approved tools, automate workflows, and request human approval when required."
         },
         {
-          "eyebrow": "Model layer",
-          "title": "Customization and prompt systems",
-          "description": "Prompt architecture, domain adaptation, fine-tuning strategy, model routing, and reusable evaluation datasets."
+          "eyebrow": "Models",
+          "title": "Model Customization & Prompt Systems",
+          "description": "Prompt engineering, model configuration, domain adaptation, and evaluation strategies for specialized AI applications."
         },
         {
           "eyebrow": "Multimodal",
-          "title": "Document, image, and audio intelligence",
-          "description": "Systems that classify, extract, summarize, and route information from complex operational content."
+          "title": "Multimodal Intelligence",
+          "description": "AI-powered document, image, and audio processing for classification, extraction, summarization, and information analysis."
+        },
+        {
+          "eyebrow": "Integration",
+          "title": "AI Integration & Automation",
+          "description": "Integrate AI capabilities with internal APIs, databases, CRM, ERP, and business applications to support connected workflows."
+        },
+        {
+          "eyebrow": "Private AI",
+          "title": "Private AI Systems",
+          "description": "Design private AI deployment architectures with access controls, data boundaries, and enterprise security considerations."
         }
       ],
-      "rowsKicker": "Method",
+      "rowsKicker": "DELIVERY FRAMEWORK",
       "rowsTitle": "Delivery pattern",
       "rows": [
         {
@@ -309,22 +351,6 @@
           "label": "Harden",
           "title": "Move from prototype to governed system",
           "description": "We add monitoring, audit trail, user feedback, fallback paths, and the operating model for continued improvement."
-        }
-      ],
-      "proofKicker": "Proof",
-      "proofTitle": "Representative work",
-      "proof": [
-        {
-          "sector": "Compliance",
-          "title": "Policy knowledge engine",
-          "description": "A secure assistant for policies, controls, and review questions with source-backed answers.",
-          "outcome": "Reduced search time and clearer review evidence."
-        },
-        {
-          "sector": "Customer operations",
-          "title": "Support workflow agent",
-          "description": "An agent prepares case summaries, recommends actions, and escalates sensitive cases to staff.",
-          "outcome": "More consistent handling across repetitive workflows."
         }
       ],
       "ctaKicker": "Next step",
@@ -355,27 +381,37 @@
       "cardsTitle": "System layers",
       "cards": [
         {
-          "eyebrow": "Data",
+          "eyebrow": "DATA",
           "title": "Retrieval and permission layer",
-          "description": "Connect documents, databases, tickets, and knowledge stores while preserving access rules and source traceability."
+          "description": "Connect documents, databases, tickets, and enterprise knowledge sources while preserving access permissions, source traceability, and controlled information retrieval."
         },
         {
-          "eyebrow": "Runtime",
+          "eyebrow": "RUNTIME",
           "title": "Agent orchestration",
-          "description": "Plan tasks, call tools, validate outputs, request approval, and hand off when the workflow requires a person."
+          "description": "Coordinate AI agents, task execution, tool calls, output validation, human approvals, and workflow handoffs."
         },
         {
-          "eyebrow": "Models",
+          "eyebrow": "MODELS",
           "title": "Model routing and adaptation",
-          "description": "Choose the right model path for cost, latency, accuracy, privacy, and domain-specific behavior."
+          "description": "Select suitable AI models for different tasks, manage prompts and model configurations, and support domain-specific adaptation."
         },
         {
-          "eyebrow": "Control",
+          "eyebrow": "CONTROL",
           "title": "Monitoring and evaluation",
-          "description": "Track quality, latency, hallucination patterns, escalation events, feedback, and regression risk."
+          "description": "Evaluate AI response quality, track system performance, detect failures, and support continuous improvements through monitoring and feedback."
+        },
+        {
+          "eyebrow": "INTEGRATION",
+          "title": "API and tool integration",
+          "description": "Connect AI capabilities with existing enterprise applications, internal APIs, databases, and business automation systems."
+        },
+        {
+          "eyebrow": "SECURITY",
+          "title": "Security and governance",
+          "description": "Apply access controls, audit logging, data protection boundaries, and human oversight to support secure enterprise AI operations."
         }
       ],
-      "rowsKicker": "Method",
+      "rowsKicker": "SECURITY & GOVERNANCE",
       "rowsTitle": "Security and governance",
       "rows": [
         {
@@ -394,27 +430,50 @@
           "description": "We create test sets, failure taxonomies, and regression checks so production behavior is observable."
         }
       ],
-      "proofKicker": "Proof",
-      "proofTitle": "Architecture patterns",
-      "proof": [
-        {
-          "sector": "Secure search",
-          "title": "Permission-aware retrieval",
-          "description": "Users only retrieve content they are allowed to access, while answers keep source context visible.",
-          "outcome": "Better knowledge access without bypassing governance."
-        },
-        {
-          "sector": "Agent control",
-          "title": "Approval-gated automation",
-          "description": "Agents can prepare and recommend work while people approve final actions in sensitive workflows.",
-          "outcome": "Automation speed with operational control."
-        }
-      ],
       "ctaKicker": "Next step",
       "ctaTitle": "Need proof patterns?",
       "ctaBody": "Explore representative case studies for compliance, operations, research, and commerce teams.",
       "ctaHref": "/case-studies",
-      "ctaLabel": "View case studies"
+      "ctaLabel": "View case studies",
+      "workflow": {
+        "trail": "Permission-aware retrieval → orchestration & model routing → evaluation → human approval → controlled execution",
+        "boundary": "Controlled data access boundary",
+        "rest": "Source references, review paths, logs, and scorecards support traceability.",
+        "stages": [
+          {
+            "title": "Retrieval & permissions",
+            "description": "Connect documents and databases while preserving access rules and source references."
+          },
+          {
+            "title": "Agents & model routing",
+            "description": "Coordinate tasks and tools; choose models for cost, latency, accuracy, and privacy."
+          },
+          {
+            "title": "Monitoring & evaluation",
+            "description": "Check quality, latency, failure patterns, and regression risk."
+          },
+          {
+            "title": "Human approval",
+            "description": "Pause sensitive actions for review according to policy and workflow risk."
+          },
+          {
+            "title": "Controlled execution",
+            "description": "Run approved tool actions with logs, feedback, and ongoing monitoring."
+          }
+        ],
+        "values": [
+          "Retrieve only permitted information and preserve its source context.",
+          "Orchestrate tasks and select an appropriate model path for the workflow.",
+          "Evaluate output quality and monitor failures before advancing.",
+          "Request explicit human approval for sensitive actions.",
+          "Illustrate an approved action while keeping logs and feedback for ongoing evaluation."
+        ],
+        "demo": "Illustrative workflow · not live system status",
+        "approval": "Illustrative approval",
+        "pending": "Pending",
+        "done": "Complete"
+      },
+      "cardsNote": "Integration and Security are proposed architectural layers; implementation details require confirmation."
     },
     "case-studies": {
       "slug": "case-studies",
@@ -439,26 +498,36 @@
       "cards": [
         {
           "eyebrow": "Compliance",
-          "title": "Policy knowledge engine",
-          "description": "A secure search and answer system for controls, policy documents, review notes, and internal guidance."
+          "title": "Policy Knowledge Engine",
+          "description": "A secure knowledge retrieval system for internal policies, controls, guidance, review notes, and compliance documentation."
         },
         {
           "eyebrow": "Operations",
-          "title": "Customer operations agent",
-          "description": "An agent workflow that prepares case summaries, suggests next actions, and escalates sensitive situations."
+          "title": "Customer Operations Agent",
+          "description": "An AI workflow that prepares customer case summaries, suggests next actions, and escalates sensitive situations."
         },
         {
           "eyebrow": "Research",
-          "title": "Document intelligence pipeline",
-          "description": "A pipeline that extracts, compares, summarizes, and routes information from long technical document sets."
+          "title": "Document Intelligence Pipeline",
+          "description": "A document processing workflow that extracts, compares, and summarizes structured information from technical documents and supports expert review."
         },
         {
           "eyebrow": "Commerce",
-          "title": "Inventory reasoning copilot",
-          "description": "A decision-support layer that combines product, demand, and operations signals for planning teams."
+          "title": "Inventory Reasoning Copilot",
+          "description": "An AI assistant that analyzes inventory, product, and demand information, highlights anomalies, and supports operational planning decisions."
+        },
+        {
+          "eyebrow": "Support",
+          "title": "Customer Support Assistant",
+          "description": "An AI-powered support workflow for knowledge retrieval, request classification, response drafting, and escalation."
+        },
+        {
+          "eyebrow": "Analytics",
+          "title": "Business Analytics Assistant",
+          "description": "An AI-assisted reporting system that summarizes business data, identifies trends, and supports decision-making."
         }
       ],
-      "rowsKicker": "Method",
+      "rowsKicker": "EVALUATION CRITERIA",
       "rowsTitle": "How every study is evaluated",
       "rows": [
         {
@@ -477,33 +546,22 @@
           "description": "We define monitoring, ownership, feedback loops, and operating processes before scaling usage."
         }
       ],
-      "proofKicker": "Proof",
-      "proofTitle": "Selected outcomes",
-      "proof": [
-        {
-          "sector": "Compliance",
-          "title": "Faster evidence discovery",
-          "description": "Policy answers remain connected to source context, so reviewers can verify instead of starting from scratch.",
-          "outcome": "Less manual searching during review cycles."
-        },
-        {
-          "sector": "Operations",
-          "title": "More consistent case preparation",
-          "description": "Agents prepare summaries and recommended next steps using the same business rules across teams.",
-          "outcome": "Reduced variance in repetitive operational work."
-        },
-        {
-          "sector": "Research",
-          "title": "Structured document review",
-          "description": "Long documents are extracted into consistent fields, compared, and routed for expert review.",
-          "outcome": "Specialists spend more time judging, less time sorting."
-        }
-      ],
       "ctaKicker": "Next step",
       "ctaTitle": "Have a workflow that looks similar?",
       "ctaBody": "Send the process, data sources, users, and risk constraints. We can map the first AI system path.",
       "ctaHref": "/contact",
-      "ctaLabel": "Start a discussion"
+      "ctaLabel": "Start a discussion",
+      "illustrativeLabel": "Illustrative Use Case",
+      "heroNetwork": {
+        "label": "AI workflow network",
+        "summary": "Private knowledge → AI agents → review → approved action",
+        "descriptions": [
+          "Retrieve documents and data while preserving source context.",
+          "Coordinate AI reasoning, tasks, and tool use.",
+          "Check output quality and request human review.",
+          "Execute approved workflows with controlled handoffs."
+        ]
+      }
     },
     "contact": {
       "slug": "contact",
@@ -528,21 +586,42 @@
       "cards": [
         {
           "eyebrow": "New project",
-          "title": "Discuss an AI system",
-          "description": "Share the workflow, users, data sources, current tools, and what a useful first prototype would prove."
+          "title": "New AI Project",
+          "description": "Discuss a new AI system, business workflow, requirements, and expected outcomes.",
+          "action": "Discuss project"
         },
         {
           "eyebrow": "Technical review",
-          "title": "Assess an existing AI initiative",
-          "description": "Bring an existing prototype, RAG system, or agent workflow for evaluation, risk review, and production planning."
+          "title": "Technical Review",
+          "description": "Request an assessment of an existing AI prototype, RAG system, or agent workflow.",
+          "action": "Request review"
         },
         {
           "eyebrow": "Partnership",
-          "title": "Build with NativeLab AI",
-          "description": "For product teams, consultancies, and operators that need a specialist AI systems partner."
+          "title": "Partnership",
+          "description": "Explore collaboration, technology partnerships, and joint AI development opportunities.",
+          "action": "Explore partnership"
+        },
+        {
+          "eyebrow": "Consultation",
+          "title": "AI Consultation",
+          "description": "Discuss potential AI applications, technical feasibility, and implementation approaches.",
+          "action": "Request consultation"
+        },
+        {
+          "eyebrow": "Support",
+          "title": "Technical Support",
+          "description": "Request technical assistance or follow-up for an existing project.",
+          "action": "Request support"
+        },
+        {
+          "eyebrow": "Meeting request",
+          "title": "Book a Meeting",
+          "description": "Arrange a discussion about project requirements, architecture, or collaboration opportunities.",
+          "action": "Request a meeting"
         }
       ],
-      "rowsKicker": "Method",
+      "rowsKicker": "PROJECT REQUIREMENTS",
       "rowsTitle": "What to include",
       "rows": [
         {
@@ -561,8 +640,6 @@
           "description": "Define what a successful prototype should demonstrate before production planning begins."
         }
       ],
-      "proofKicker": "Proof",
-      "proofTitle": "Engagement fit",
       "proof": [
         {
           "sector": "Best fit",
@@ -580,8 +657,9 @@
       "ctaKicker": "Next step",
       "ctaTitle": "Send the workflow brief",
       "ctaBody": "Email the process, data sources, team, and intended outcome. We will respond with the best next step.",
-      "ctaHref": "mailto:studio@nativelab.ai",
-      "ctaLabel": "Email NativeLab AI"
+      "ctaHref": "mailto:Info@nativelab.ai",
+      "ctaLabel": "Email NativeLab AI",
+      "emailTemplate": "Name / Company:\nWorkflow or request:\nRelevant systems and data:\nPreferred contact details:\nPreferred meeting times (if applicable):"
     }
   },
   "Visual": {
@@ -629,12 +707,258 @@
     "toolAction": "inside your tools."
   },
   "Chat": {
-    "status": "Contact our team",
-    "greeting": "Hello 👋 How can we help? Choose a contact option below to tell us about your project.",
-    "email": "Email",
-    "phone": "Phone",
-    "contact": "Contact",
     "open": "Open contact chat",
     "close": "Close contact chat"
+  },
+  "Footer": {
+    "navigation": "Navigation",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "unavailable": "Official profiles coming soon."
+  },
+  "Articles": {
+    "sortLabel": "Sort articles",
+    "sortRecent": "Latest",
+    "sortTitle": "Title A–Z",
+    "label": "ARTICLE",
+    "heroLead": "Ideas that move",
+    "heroAccent": "AI forward",
+    "intro": "Practical insights, technical guides, and real-world stories from the NativeLab AI team.",
+    "edition": "ENGINEERING · STRATEGY · REAL WORK",
+    "search": "Search articles, topics, or keywords...",
+    "searchLabel": "Search articles",
+    "clear": "Clear search",
+    "submit": "Search",
+    "categories": {
+      "all": "All",
+      "technology": "Technology",
+      "use-case": "Use Case",
+      "research": "Research",
+      "guide": "Guide",
+      "industry": "Industry",
+      "company": "Company"
+    },
+    "filterLabel": "Filter articles by category",
+    "latest": "Latest Insights",
+    "featured": "Featured perspectives",
+    "results": "{count} articles",
+    "emptyTitle": "No articles found",
+    "emptyBody": "Try a different keyword or explore all categories.",
+    "reset": "Show all articles",
+    "draft": "Editorial draft",
+    "unpublished": "Not yet published",
+    "reading": "{minutes} min read",
+    "read": "Read article",
+    "back": "Back to articles",
+    "toc": "In this article",
+    "related": "Continue exploring",
+    "share": "Share article",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "copyError": "Unable to copy. Select and copy the link below.",
+    "shareError": "Sharing is unavailable. Copy the link instead.",
+    "draftNotice": "Editorial preview — proposed content for review. These articles describe approaches and illustrative scenarios, not verified client projects or measured results. Publication dates and author credits will appear after approval.",
+    "englishEdition": "Articles are available in English, Lao, and Thai. English edition shown.",
+    "takeaway": "Key takeaway",
+    "coverAlt": "Abstract green technology illustration for {title}",
+    "home": "Home",
+    "linkLabel": "Article link"
+  },
+  "Assistant": {
+    "intro": "Your next AI workflow starts with us.",
+    "sub": "Verify your Email address to chat with the NATIVE AI assistant.",
+    "first": "First name",
+    "surname": "Surname",
+    "consent": "I agree to use my name and email for verification, and to send my chat messages to the AI provider under the policy below.",
+    "policy": "Privacy & retention",
+    "policyText": "Your name and Email address are used for verification. In live email mode, Resend delivers the code. In live AI mode, chat messages are sent to OpenAI to generate replies. Test Email and Mock AI modes stay local. Avoid secrets or sensitive records. Profiles are deleted after 30 days of inactivity; messages after 30 days; sign-in sessions expire after 7 days. Expired records are removed on the next service request. You can erase your data below. Provider retention policies also apply.",
+    "sendCode": "Continue",
+    "verifyTitle": "Check your Email",
+    "verifyText": "Enter the six-digit code from your email. It expires in 10 minutes. Five attempts are allowed per code.",
+    "code": "Verification code",
+    "verify": "Verify & start chatting",
+    "resend": "Resend code",
+    "change": "Use another email",
+    "seconds": "seconds",
+    "welcome": "Hi, {name}. I’m the NATIVE AI assistant. Tell me about the workflow you want to improve.",
+    "placeholder": "Ask about your AI workflow…",
+    "send": "Send message",
+    "typing": "The assistant is responding…",
+    "reset": "New conversation",
+    "resetConfirm": "Delete this conversation?",
+    "yes": "Confirm",
+    "cancel": "Cancel",
+    "logout": "Sign out",
+    "erase": "Erase my data",
+    "eraseConfirm": "Delete your profile, sessions, and all chat history?",
+    "note": "AI-generated answers can be inaccurate. Please verify important details.",
+    "unavailable": "The assistant is not available yet. Contact our team by email while we finish setting up verification and AI services.",
+    "contact": "Email our team",
+    "loading": "Checking your secure session…",
+    "verified": "Email verified",
+    "register": "Register",
+    "confirm": "Verify",
+    "chat": "Chat",
+    "errors": {
+      "unavailable": "The service is not configured yet. Please contact our team.",
+      "invalid": "Please check the form and try again.",
+      "invalidRequest": "The request could not be read. Refresh the page and try again.",
+      "invalidName": "Enter a valid first name and surname (up to 70 characters).",
+      "consentRequired": "Privacy consent is required.",
+      "invalidCode": "This code is incorrect, expired, or has reached its attempt limit. Request a new code.",
+      "cooldown": "Please wait before requesting another code.",
+      "rateLimited": "Too many attempts. Please wait and try again.",
+      "emailFailed": "We could not send the email. Please try again later.",
+      "aiFailed": "The response was interrupted. Your sent message is saved; please try again.",
+      "unauthorized": "Your session has expired. Please verify your email again.",
+      "busy": "A response is still being prepared. Please wait.",
+      "tooLong": "Messages must contain 1–2,000 characters.",
+      "forbidden": "Please refresh the page and try again.",
+      "invalidEmail": "Enter a valid email address.",
+      "aiUnavailable": "AI is not configured. Set server credentials or enable development Mock AI Mode.",
+      "invalidInquiry": "Enter your inquiry (1–4,000 characters) and keep the subject under 160 characters.",
+      "guestExpired": "Your chat session expired. Select Start AI Chat to begin again."
+    },
+    "progress": "Registration progress",
+    "validation": {
+      "required": "Please complete this field.",
+      "code": "Enter the six-digit verification code.",
+      "consent": "Please give privacy consent to continue.",
+      "email": "Enter a valid Email address."
+    },
+    "email": "Email",
+    "testEmail": "TEST MODE · Email is not sent. Retrieve your OTP using the local server CLI.",
+    "mockLabel": "Mock AI",
+    "mockMode": "MOCK AI · Scripted interface test. No live AI requests are made.",
+    "aiUnavailable": "AI is not configured. Set server credentials or enable development Mock AI Mode.",
+    "expires": "Code expires in {seconds} seconds.",
+    "expired": "Code expired. Request a new code.",
+    "mockResponse": "Mock AI — scripted test response, not a live AI answer. NativeLab AI designs private AI systems. Services described on the site include {services}. Contact {email} or {phone} to discuss your workflow. Case-study examples are illustrative, not verified client results.",
+    "flow": {
+      "welcome": "Welcome to NativeLab AI",
+      "help": "How can we help you today?",
+      "start": "Start AI Chat",
+      "chatDescription": "Ask our AI assistant about NativeLab AI.",
+      "contact": "Contact Us",
+      "contactDescription": "Send an inquiry to our team.",
+      "back": "Back to Welcome",
+      "subject": "Subject (optional)",
+      "message": "Message / Project Inquiry",
+      "messagePlaceholder": "Tell us about your project, questions, or how we can help.",
+      "guestWelcome": "Hello! Ask us about NativeLab AI and our services.",
+      "guestStatus": "AI assistant",
+      "contactIntro": "Tell us how we can help",
+      "verifyText": "Enter the six-digit OTP to verify your Email before submitting your inquiry.",
+      "sent": "Your message has been sent!",
+      "sentDescription": "Thank you for contacting NativeLab AI. Our team will review your inquiry and get back to you.",
+      "testSaved": "Test inquiry saved",
+      "testDescription": "Your Email was verified and your inquiry was saved locally. TEST MODE does not send email notifications to our team.",
+      "pending": "Inquiry saved · notification pending",
+      "pendingDescription": "Your verified inquiry was saved, but the company email notification has not been confirmed. Retry safely below.",
+      "retry": "Retry notification",
+      "submitting": "Submitting your inquiry…",
+      "policy": "We use your contact details to verify your Email and handle your inquiry. Contact records are retained for 30 days. Anonymous chat history expires after 24 hours. Do not share sensitive information. TEST MODE and Mock AI remain local; no email or AI provider is contacted. In live mode, chat messages and recent conversation history are sent to the configured AI provider; contact Email and inquiries are sent through the configured email provider.",
+      "verifyButton": "Verify and submit inquiry",
+      "progress": "Contact request steps",
+      "invalidInquiry": "Enter your inquiry (1–4,000 characters) and keep the subject under 160 characters.",
+      "status": "AI assistant · Chat or contact our team",
+      "consent": "I consent to using my name, Email and inquiry to verify my Email and respond to my request, according to the privacy notice."
+    }
+  },
+  "Legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "sections": [
+        [
+          "Information we collect",
+          "If you use the AI assistant, we request your first name, surname, Email address, and consent. We store your verified profile, chat messages, and session information to provide the service. Security controls also process request information to limit abuse."
+        ],
+        [
+          "How information is used",
+          "Your email is used for verification. Email delivery uses Resend, and AI responses use OpenAI. Chat text is sent to the AI provider to generate a response. Do not submit passwords, confidential company documents, or sensitive personal information. Provider privacy policies apply to their processing."
+        ],
+        [
+          "Retention and controls",
+          "Chat messages and inactive profiles are removed after 30 days when the service next performs cleanup. Authentication sessions expire after 7 days; verification codes expire after 10 minutes. You can reset your conversation, sign out, or delete your assistant profile and associated chats in the assistant. These actions do not control a provider’s independent retention."
+        ],
+        [
+          "Cookies and contact",
+          "The site uses cookies for language preferences and assistant authentication. For privacy questions or requests, email Info@nativelab.ai. This notice describes the website and assistant; any separate client engagement requires its own agreed data arrangements."
+        ]
+      ]
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "sections": [
+        [
+          "Using this website",
+          "This website provides information about NATIVE AI and a conversational assistant. Use it lawfully and do not attempt to bypass verification, overload the service, or access another person’s account."
+        ],
+        [
+          "AI-generated information",
+          "Assistant responses may be incomplete or incorrect. Review answers before relying on them. The assistant does not approve business decisions or execute actions on your behalf. Website examples are illustrative and are not live operational status."
+        ],
+        [
+          "Content and engagements",
+          "Respect the rights associated with website content and branding. Information on this website does not create a service agreement; project scope, fees, responsibilities, and delivery terms must be agreed separately."
+        ],
+        [
+          "Availability and questions",
+          "Features and availability may change. Do not submit confidential or sensitive information through the assistant. Contact Info@nativelab.ai for questions about website use or a proposed engagement."
+        ]
+      ]
+    }
+  },
+  "AssistantEmail": {
+    "subject": "Your NATIVE AI verification code",
+    "body": "Your NATIVE AI verification code is {code}. It expires in 10 minutes. Do not share it. If you did not request this, ignore this email."
+  },
+  "CapabilitiesExperience": {
+    "titleLead": "Enterprise AI,",
+    "titleAccent": "built for your operations.",
+    "description": "Connect private knowledge, automate the work between teams, and integrate AI with the systems you already use.",
+    "primary": "Discuss your project",
+    "secondary": "Explore capabilities",
+    "diagramLabel": "A connected AI workflow",
+    "diagramNote": "From your information to a reviewed action.",
+    "source": "Company knowledge",
+    "sourceDetail": "Documents · databases · policies",
+    "core": "AI coordination",
+    "coreDetail": "Retrieval · approved tools · review",
+    "action": "Business workflow",
+    "actionDetail": "Connected to your applications",
+    "boundary": "Controlled data access",
+    "review": "Human approval",
+    "diagramCaption": "Architecture overview",
+    "servicesIntro": "Six capabilities. One connected approach.",
+    "servicesBody": "Start with the work that matters. Combine the right capabilities around your data, your tools, and your team.",
+    "deliverable": "Typical deliverable",
+    "deliverables": [
+      "An internal search experience with source citations.",
+      "A tool-connected workflow with approval checkpoints.",
+      "Task-specific prompts and an evaluation strategy.",
+      "Structured information extracted for expert review.",
+      "An AI workflow connected to internal applications.",
+      "A deployment design with defined access and data boundaries."
+    ],
+    "deliveryIntro": "A clear path from scope to operation.",
+    "deliveryBody": "Define the workflow, build the core, and prepare the system for real operational use.",
+    "receives": "What you receive",
+    "outputs": [
+      "A defined workflow, data sources, and success criteria.",
+      "A working prototype with permissions and a review path.",
+      "Monitoring, an audit trail, and an operating model."
+    ],
+    "ctaTitle": "Let’s start with your workflow.",
+    "ctaBody": "Tell us where your team spends time, where knowledge gets lost, and which systems need to work together.",
+    "technology": "Explore the architecture"
+  },
+  "ContactHero": {
+    "titleStart": "Start the",
+    "titleHighlight": "right conversation",
+    "titleEnd": "with NativeLab AI.",
+    "description": "Tell us about your goals, challenges, or ideas. Our team is ready to discuss how AI can deliver real impact for your business.",
+    "contactAction": "Contact NativeLab AI"
   }
 }

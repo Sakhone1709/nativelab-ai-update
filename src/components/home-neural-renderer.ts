@@ -9,7 +9,7 @@ type SphereFrame = {
 };
 type Point = { x: number; y: number };
 const GREEN = "#76b900";
-export function createHomeNeuralRenderer(copy: VisualCopy = {}, fontFamily = "Arial, sans-serif") {
+export function createHomeNeuralRenderer(copy: VisualCopy = {}, fontFamily = "Arial, sans-serif", brandLogo?: HTMLImageElement) {
   function draw(f: SphereFrame) {
     const {ctx, mobile} = f;
     const t = f.reduced ? 8 : f.time;
@@ -86,7 +86,10 @@ export function createHomeNeuralRenderer(copy: VisualCopy = {}, fontFamily = "Ar
     // Brand glyph on front face, transformed onto its plane.
     const origin=project(-.35,.78,.354),right=project(.35,.78,.354),down=project(-.35,.06,.354);
     ctx.save();ctx.transform((right.x-origin.x)/100,(right.y-origin.y)/100,(down.x-origin.x)/100,(down.y-origin.y)/100,origin.x,origin.y);
-    ctx.font="700 65px Arial, sans-serif";ctx.textAlign="center";ctx.fillStyle="#d4ff98";ctx.shadowColor=GREEN;ctx.shadowBlur=15;ctx.fillText("N",50,73);ctx.restore();
+    if(brandLogo?.complete && brandLogo.naturalWidth) {
+      ctx.drawImage(brandLogo,8,8,84,84);
+    }
+    ctx.restore();
     [cube.a,cube.b,cube.c,cube.d,cube.cc,cube.dd].forEach(p=>dot(p,2,.9));
     // Orbiting data paths connect the core to status panels.
     for(let ring=0;ring<2;ring++){

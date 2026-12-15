@@ -1,16 +1,32 @@
 import { getTranslations } from 'next-intl/server';
+import {ContactOfficeHero} from '@/components/contact-office-hero';
+import Image from 'next/image';
+import {contactTypes} from '@/lib/analytics';
 import { visualKeys, visualText, type VisualCopy } from '@/lib/visual-copy';
 import { HeroAtmosphere } from "@/components/hero-atmosphere";
-import { CaseWorkflow } from "@/components/case-workflow";
+import { TechnologyWorkflow } from "@/components/technology-workflow";
 import { CaseIntro } from "@/components/case-intro";
+import { CompanyLocation } from "@/components/company-location";
 import {
   ArrowRight,
   Blocks,
-  CheckCircle2,
-  CircuitBoard,
+  Target,
+  Eye,
+  HeartHandshake,
+  Rocket,
+  Workflow,
+  BrainCircuit,
+  Plug,
   FileSearch,
+  SlidersHorizontal,
+  ScanSearch,
+  Handshake,
+  MessagesSquare,
+  LifeBuoy,
+  CalendarDays,
+  PackageSearch,
+  Bot,
   ShieldCheck,
-  LockKeyhole,
   Database,
   ChartNoAxesCombined,
   Cloud,
@@ -24,7 +40,12 @@ import { Link } from "@/i18n/navigation";
 import type { ProfilePageContent } from "@/lib/profile-pages";
 import type { SharedCopy } from "@/lib/site-copy";
 
-const cardIcons = [CircuitBoard, Blocks, FileSearch, ShieldCheck] as const;
+const companyIcons = [Target, Eye, Users, ShieldCheck, HeartHandshake, Rocket] as const;
+const technologyIcons = [Database, Workflow, BrainCircuit, ChartNoAxesCombined, Plug, ShieldCheck] as const;
+const capabilityIcons = [Database, Workflow, SlidersHorizontal, ScanSearch, Plug, ShieldCheck] as const;
+const caseIcons = [FileSearch, Workflow, ScanSearch, PackageSearch, Bot, ChartNoAxesCombined] as const;
+const contactIcons = [Rocket, ScanSearch, Handshake, MessagesSquare, LifeBuoy, CalendarDays] as const;
+const pageIcons = {company:companyIcons, technology:technologyIcons, capabilities:capabilityIcons, "case-studies":caseIcons, contact:contactIcons};
 
 export async function ProfilePage({
   content,
@@ -42,15 +63,9 @@ export async function ProfilePage({
     <main className={`page-${content.slug} min-h-screen bg-background text-foreground`}>
       <SiteHeader nav={shared.nav} />
 
-      <section className={`profile-hero hero-${content.slug} relative isolate overflow-hidden border-b border-border pt-16`}>
-        {content.slug !== "case-studies" && <HeroAtmosphere kind={content.slug} />}
-        {content.slug === "company" && <div className="company-callouts" aria-hidden="true">
-          <div className="company-callout company-real"><Database /><div><strong>{v('REAL-WORLD')}</strong><p>{v('Built for production operations.')}</p></div></div>
-          <div className="company-callout company-private"><LockKeyhole /><div><strong>{v('Private')}</strong><p>{v('Your data stays inside your environment.')}</p></div></div>
-          <div className="company-callout company-scale"><ChartNoAxesCombined /><div><strong>{v('SCALABLE')}</strong><p>{v('From pilot to enterprise deployment.')}</p></div></div>
-          <div className="company-callout company-trust"><ShieldCheck /><div><strong>{v('TRUSTED')}</strong><p>{v('Governance and evaluation by design.')}</p></div></div>
-        </div>}
-        <div className="technical-grid absolute inset-0 -z-10 opacity-50" />
+      {content.slug === "contact" ? <ContactOfficeHero content={content} shared={shared}/> : <section className={`profile-hero hero-${content.slug} relative isolate overflow-hidden border-b border-border pt-16`}>
+        {content.slug !== "case-studies" && content.slug !== "company" && <HeroAtmosphere kind={content.slug} />}
+        {content.slug !== "company" && <div className="technical-grid absolute inset-0 -z-10 opacity-50" />}
         <div className="mx-auto grid w-full max-w-7xl gap-10 px-5 py-20 sm:px-8 lg:grid-cols-[1.12fr_0.88fr] lg:px-10 lg:py-28">
           <div>
             <p className="overline text-primary">{content.kicker}</p>
@@ -100,24 +115,32 @@ export async function ProfilePage({
           </div>
           </div>
         </div>
-      </section>
+        {content.slug === "company" && <div className="company-office-visual" aria-hidden="true">
+          <Image src="/images/company-office-hero-v1.png" alt="" fill sizes="100vw" preload className="company-office-image" />
+        </div>}
+      </section>}
 
       <section className="border-b border-border bg-background">
         <div className="mx-auto w-full max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-28">
-          <SectionHeader kicker={content.kicker} title={content.cardsTitle} />
-          <div className="bento-grid mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          <SectionHeader kicker={content.kicker} title={content.cardsTitle} body={content.cardsNote} />
+          <div className={`profile-system-grid ${content.slug}-profile-grid home-capabilities-grid mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3`}>
             {content.cards.map((card, index) => {
-              const Icon = cardIcons[index % cardIcons.length];
+              const icons = pageIcons[content.slug];
+              const Icon = icons[index % icons.length];
 
+              const CardTag = content.slug === "contact" ? "a" : "article";
+              const contactHref = content.slug === "contact" ? `mailto:${shared.footer.email}?subject=${encodeURIComponent(`NATIVE AI — ${card.title}`)}&body=${encodeURIComponent(`${card.title}\n\n${content.emailTemplate || ""}`)}` : undefined;
               return (
-                <article
-                  className="rounded-md border border-border bg-card p-6"
+                <CardTag
+                  data-contact-type={content.slug === "contact" ? contactTypes[index] : undefined}
+                  href={contactHref}
+                  className={`profile-system-card ${content.slug}-profile-card home-capability-card group flex flex-col items-center rounded-md border border-border bg-card p-6 text-center`}
                   key={card.title}
 
 
                 >
-                  <div className="flex h-11 w-11 items-center justify-center rounded-md bg-secondary text-primary">
-                    <Icon aria-hidden="true" className="h-5 w-5" />
+                  <div className="home-capability-icon flex shrink-0 items-center justify-center text-primary">
+                    <Icon aria-hidden="true" className="h-10 w-10" />
                   </div>
                   <p className="mt-7 font-mono text-xs font-semibold uppercase text-primary">
                     {card.eyebrow}
@@ -129,21 +152,18 @@ export async function ProfilePage({
                     {card.description}
                   </p>
 
-                </article>
+                  {content.slug === "case-studies" && <p className="profile-case-badge mt-auto pt-5 text-xs text-primary">{content.illustrativeLabel}</p>}
+                  {content.slug === "contact" && <span className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-primary">{card.action}<ArrowRight aria-hidden="true" size={16}/></span>}
+                </CardTag>
               );
             })}
           </div>
         </div>
       </section>
 
-      {content.slug === "case-studies" && <section className="case-workflow-section border-b border-border bg-background">
+      {content.slug === "technology" && <section id="technology-workflow" className="case-workflow-section border-b border-border bg-background">
         <div className="mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10">
-          {content.slug === "case-studies" && <CaseWorkflow cards={[
-            {title:v('Knowledge'),description:v('Private documents and domain data')},
-            {title:v('Agents'),description:v('Multi-agent orchestration with governance')},
-            {title:v('Evaluation'),description:v('Test sets and real-world behavior')},
-            {title:v('Automation'),description:v('Integrated with enterprise tools and workflows')},
-          ]} />}
+          <TechnologyWorkflow />
         </div>
       </section>}
 
@@ -176,39 +196,6 @@ export async function ProfilePage({
         </div>
       </section>
 
-      <section className="border-b border-border bg-background">
-        <div className="mx-auto w-full max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-28">
-          <SectionHeader kicker={content.proofKicker} title={content.proofTitle} />
-          <div className={`mt-12 grid gap-4 ${content.proof.length === 2 ? "lg:grid-cols-2" : "lg:grid-cols-3"}`}>
-            {content.proof.map((item) => (
-              <article
-                className="flex min-h-72 flex-col rounded-md border border-border bg-card p-6"
-                key={item.title}
-              >
-                <p className="font-mono text-xs font-semibold uppercase text-primary">
-                  {item.sector}
-                </p>
-                <h2 className="mt-5 text-xl font-semibold text-foreground">
-                  {item.title}
-                </h2>
-                <p className="mt-4 text-sm leading-7 text-muted-foreground">
-                  {item.description}
-                </p>
-                <div className="mt-auto flex items-start gap-3 border-t border-border pt-5">
-                  <CheckCircle2
-                    aria-hidden="true"
-                    className="mt-0.5 h-5 w-5 shrink-0 text-primary"
-                  />
-                  <p className="text-sm font-semibold leading-6 text-foreground">
-                    {item.outcome}
-                  </p>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="bg-muted px-5 py-16 sm:px-8 lg:px-10">
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-6 rounded-md border border-border bg-background p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between">
           <div>
@@ -219,6 +206,7 @@ export async function ProfilePage({
             <p className="mt-4 max-w-2xl text-sm leading-7 text-muted-foreground">
               {content.ctaBody}
             </p>
+            {content.slug === "contact" && <div className="mt-5 max-w-2xl space-y-3 text-sm leading-7 text-muted-foreground">{content.proof?.map(item=><p key={item.title}><strong className="text-foreground">{item.sector}: {item.title}.</strong> {item.description} {item.outcome}</p>)}</div>}
           </div>
           {isExternalCta ? (
             <a
@@ -240,6 +228,7 @@ export async function ProfilePage({
         </div>
       </section>
 
+      {content.slug === "company" && <CompanyLocation />}
       <SiteFooter footer={shared.footer} />
     </main>
   );

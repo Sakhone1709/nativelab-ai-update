@@ -13,6 +13,7 @@ import { notFound } from "next/navigation";
 
 import "@/app/globals.css";
 import { Experience } from "@/components/experience";
+import { GoogleAnalytics } from "@/components/google-analytics";
 import { isLocale, Locale, routing } from "@/i18n/routing";
 
 const inter = Inter({
@@ -115,7 +116,7 @@ export default async function LocaleLayout({
       lang={locale}
     >
       <body>
-        <NextIntlClientProvider><Experience>{children}</Experience></NextIntlClientProvider>
+        <NextIntlClientProvider><Experience>{children}</Experience><GoogleAnalytics /></NextIntlClientProvider>
       </body>
     </html>
   );

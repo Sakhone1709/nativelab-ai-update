@@ -1,0 +1,41 @@
+/* Preserve the original spatial workflow; keep all refinements local. */
+.page-technology .case-workflow-section > .mx-auto { max-width:var(--site-content-width); padding-inline:var(--site-gutter); }
+.case-workflow-section .technology-workflow-refined { max-width:none; margin:0; }
+.technology-workflow-refined .workflow-demo { font-size:12px; line-height:1.8; margin-bottom:8px; }
+.technology-workflow-refined .workflow-order { font-size:14px; line-height:1.85; max-width:100%; }
+.technology-workflow-refined .workflow-diagram { height:auto; margin-top:20px; padding-top:40px; padding-bottom:32px; }
+.technology-workflow-refined .workflow-stages { display:grid; grid-template-columns:31% 26% 31%; column-gap:6%; row-gap:74px; align-items:start; }
+.technology-workflow-refined .workflow-stage { position:relative; inset:auto; width:auto; min-width:0; }
+.technology-workflow-refined .stage-0 { grid-column:1; grid-row:1; }
+.technology-workflow-refined .stage-1 { grid-column:3; grid-row:1; }
+.technology-workflow-refined .stage-2 { grid-column:1; grid-row:2; }
+.technology-workflow-refined .stage-3 { grid-column:2; grid-row:2; margin-top:48px; }
+.technology-workflow-refined .stage-4 { grid-column:3; grid-row:2; }
+.technology-workflow-refined .workflow-stage button { min-height:170px; padding:22px; border-radius:12px; background:var(--color-card,#0b1c11); border-color:#76b90033; color:var(--color-muted-foreground); transition:border-color 250ms,background 250ms; }
+.technology-workflow-refined .workflow-stage[data-active="true"] button { border-color:#76b90099; background:#11200e; }
+.technology-workflow-refined .workflow-stage-top { gap:10px; align-items:flex-start; }
+.technology-workflow-refined .workflow-stage-top > svg { width:24px; height:24px; margin-top:2px; }
+.technology-workflow-refined .workflow-stage strong { font-size:16px; line-height:1.6; }
+.technology-workflow-refined .workflow-number { font-size:12px; line-height:2; }
+.technology-workflow-refined .workflow-description { font-size:14px; line-height:1.85; margin-top:12px; }
+.technology-workflow-refined .workflow-state { font-size:12px; line-height:1.8; margin-top:10px; }
+.technology-workflow-refined .workflow-state svg { flex:none; }
+.technology-workflow-refined .workflow-boundary-label { top:3px; left:16px; font-size:12px; line-height:1.8; padding-inline:6px; }
+.technology-workflow-refined .workflow-track { stroke:#829b6f88; vector-effect:non-scaling-stroke; }
+.technology-workflow-refined .workflow-boundary { stroke:#81997766; vector-effect:non-scaling-stroke; }
+.technology-workflow-refined .workflow-explanation { margin-top:8px; padding:18px 0 0; min-height:72px; }
+.technology-workflow-refined .workflow-explanation p { font-size:14px; line-height:1.85; }
+.technology-workflow-refined .workflow-explanation > span { font-size:12px; line-height:2; }
+.technology-workflow-refined[data-phase="5"] { opacity:1; }
+@media(max-width:999px) {
+ .technology-workflow-refined .workflow-diagram { padding-top:0; padding-bottom:8px; }
+ .technology-workflow-refined .workflow-paths { display:none; }
+ .technology-workflow-refined .workflow-boundary-label { position:static; display:block; margin-bottom:16px; }
+ .technology-workflow-refined .workflow-stages { grid-template-columns:minmax(0,1fr); gap:28px; position:relative; }
+ .technology-workflow-refined .workflow-stages::before { content:''; position:absolute; left:26px; top:30px; bottom:30px; width:1px; background:#69895188; }
+ .technology-workflow-refined .workflow-stage { grid-column:1; grid-row:auto; margin:0; }
+ .technology-workflow-refined .workflow-stage button { min-height:0; padding:20px; position:relative; }
+ .technology-workflow-refined .workflow-stage:not(:last-child)::after { content:'↓'; position:absolute; left:20px; bottom:-25px; font-size:16px; color:#98b789; }
+ .technology-workflow-refined .workflow-explanation { margin-top:16px; }
+}
+@media(prefers-reduced-motion:reduce) { .technology-workflow-refined * { transition:none !important; } }
